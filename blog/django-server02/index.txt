@@ -7,48 +7,2058 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","django-server02",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","django-server02","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","django-server02","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"django-server02","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"django-server02"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","django-server02",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","django-server02","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","django-server02","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+19:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"django-server02","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:T134f9,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    hr: "hr",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    strong: "strong",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "django-mysql연결과-rest-framework",
+      children: "Django MySQL연결과 Rest framework"
+    }), "\n", _jsx(_components.p, {
+      children: "이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["db는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 ", _jsx(_components.code, {
+        children: "put"
+      }), "과 ", _jsx(_components.code, {
+        children: "delete"
+      }), " method를 사용하기 위해 ", _jsx(_components.code, {
+        children: "rest_framework.decorate"
+      }), "를 사용하려합니다."]
+    }), "\n", _jsx(_components.h2, {
+      id: "준비",
+      children: "준비"
+    }), "\n", _jsx(_components.p, {
+      children: "데이터베이스를 사용하고 api_view를 사용하려면 아래와 같이 설치할 게 두 가지가 있습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: ["$ pip ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " mysqlclient\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["$ pip ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " djangorestframework\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["그리고 ", _jsx(_components.code, {
+        children: "settings.py"
+      }), "에 \"나 이거 사용할거야\"라고 등록을 해줍니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# settings.py"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["INSTALLED_APPS ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token string",
+            children: "'rest_framework'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " my_database ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# 외부 파일을 가져올 것이기에 미리 적습니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["DATABASES ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " my_database", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "DATABASES ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# 가져온 것을 DATABASES에 넣어줍니다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "데이터베이스-연결하기",
+      children: "데이터베이스 연결하기"
+    }), "\n", _jsxs(_components.p, {
+      children: ["이렇게 세팅이 끝났다면 이제 ", _jsx(_components.code, {
+        children: "my_database"
+      }), "를 설정할 겁니다. 이제부터 편의상 프로젝트 최상위 폴더를 ", _jsx(_components.code, {
+        children: "root"
+      }), "라 칭하겠습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "root/my_database.py"
+      }), "를 생성합니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# root/my_database.py"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["DATABASES ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "'default'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'ENGINE'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'django.db.backends.mysql'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'NAME'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'py_board'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'USER'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'mysql_id'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'PASSWORD'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'mysql_password'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'HOST'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'localhost'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token string",
+            children: "'PORT'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'3306'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "주의할 점은 password가 노출되는 것은 좋지 않으니, .gitignore에서 꼭 등록해주어야 합니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-sh",
+      children: _jsxs(_components.code, {
+        className: "language-sh code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# .gitignore 예제"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "my_database.py\n"
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "데이터베이스 연결이 스프링과 비교하자면 매우 쉬웠습니다. 이게 연결 끝입니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["이제 이것을 활용하려면 ", _jsx(_components.code, {
+        children: "django"
+      }), "에서 지원하는 ", _jsx(_components.code, {
+        children: "query"
+      }), "에 대해 알아야합니다. 이부분은 제가 여기에 알려주고 기록한다해도 스스로가 하지않으면 안되는 영역이라 생각합니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["자주 쓰이는 것은 ", _jsx(_components.code, {
+        children: "objects.all()"
+      }), "과 ", _jsx(_components.code, {
+        children: "objects.get()"
+      }), "이라는 것 밖에는 없네요."]
+    }), "\n", _jsx(_components.h2, {
+      id: "view-구현하기",
+      children: "View 구현하기"
+    }), "\n", _jsxs(_components.p, {
+      children: ["여러가지 찾다보니 View를 구성하는 방식이 엄청 많았습니다. api_view를 사용해서 스프링의 어노테이션처럼 ", _jsx(_components.code, {
+        children: "@api_view(['GET', 'POST'])"
+      }), "이렇게 함수에 바로 붙여 설정하기도 하고, ", _jsx(_components.code, {
+        children: "api"
+      }), "를 만들 때에 ", _jsx(_components.code, {
+        children: "APIView"
+      }), "를 사용해서 ", _jsx(_components.code, {
+        children: "json"
+      }), "으로 출력하는 등의 방법이 많았습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["저는 그 중에서도 제가 사용하는데 거리낌없이 익숙한데 새로운 것들만 골라 정리하려합니다. ", _jsx(_components.code, {
+        children: "api_view"
+      }), "와 ", _jsx(_components.code, {
+        children: "View"
+      }), "를 사용해보겠습니다."]
+    }), "\n", _jsx(_components.h3, {
+      id: "djangoviews의-view-사용",
+      children: "django.views의 View 사용"
+    }), "\n", _jsxs(_components.p, {
+      children: ["View의 사용은 아직 알아볼게 많지만 정리해두겠습니다. 들어가기에 앞서 django에서는 ", _jsx(_components.code, {
+        children: "GET"
+      }), "과 ", _jsx(_components.code, {
+        children: "POST"
+      }), " 외의 요청은 ", _jsx(_components.code, {
+        children: "formdata"
+      }), "로 지원이 되지 않습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "postman"
+      }), "으로 확인해보면 ", _jsx(_components.code, {
+        children: "PUT"
+      }), "과 ", _jsx(_components.code, {
+        children: "DELETE"
+      }), "요청이 받아들여지긴 하지만 이를 사용하려면 ", _jsx(_components.code, {
+        children: "ajax"
+      }), "를 이용하거나 스프링에서 사용하던 ", _jsx(_components.code, {
+        children: "_method"
+      }), "를 ", _jsx(_components.code, {
+        children: "hidden"
+      }), "으로 보내주고 ", _jsx(_components.code, {
+        children: "views.py"
+      }), "에서 조작하면 됩니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["실제 ", _jsx(_components.code, {
+        children: "PUT"
+      }), "과 ", _jsx(_components.code, {
+        children: "DELETE"
+      }), "는 아니지만 유사하게 사용할 수는 있습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["먼저 ", _jsx(_components.code, {
+        children: "View"
+      }), "를 사용할 때를 보겠습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# views.py"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# from django.shortcuts import redirect, render, get_object_or_404"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " django", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "http ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " HttpResponse", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " JsonResponse\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " django", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "views ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " View\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "PostView"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "View", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "get"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "print"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "num", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# num이라는 이름으로 파라미터를 넘겼을 때"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      board ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " Board", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "objects", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token builtin",
+            children: "all"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      context ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["          ", _jsx(_components.span, {
+            className: "token string",
+            children: "'board'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " board\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_list.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# return HttpResponse(\"get 요청!\") <- 이것도 됩니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# return JsonResponse({"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "#   'dummy_name' : 'kimson',"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "#   'dummy_age' : 30,"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "#   'dummy_job' : 'no',"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# }) <- json데이터 뿌려줄 때"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "post"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "print"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      context ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["          ", _jsx(_components.span, {
+            className: "token string",
+            children: "'post'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "1"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_detail.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# return HttpResponse(\"post 요청!\") <- 이것도 됩니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "put"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token triple-quoted-string string",
+            children: "\"\"\"...\"\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# return HttpResponse(\"put 요청!\") <- 이것도 됩니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "delete"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token triple-quoted-string string",
+            children: "\"\"\"...\"\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# return HttpResponse(\"delete 요청!\") <- 이것도 됩니다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "url"
+      }), " 세팅은 다음과 같습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " django", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "urls ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " path\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " views\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["urlpatterns ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  path", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "''"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " views", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "PostView", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "as_view", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " name ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'post_list'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["테스트 할 때 ", _jsx(_components.code, {
+          children: "postman"
+        }), "을 사용하신다면 ", _jsx(_components.code, {
+          children: "GET"
+        }), "요청 외에는 ", _jsx(_components.code, {
+          children: "csrftoken"
+        }), "값을 넘겨줘야 합니다. ", _jsx(_components.code, {
+          children: "csrftoken"
+        }), "은 쿠키에 보시면 있습니다."]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "공식 홈페이지에서 본 튜토리얼과는 좀 다른 형태입니다. 함수들을 타고타고 올라가서 구성된 내용을 보니 대강은 이해가 됩니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["이렇게 보니 하나의 ", _jsx(_components.code, {
+        children: "path"
+      }), "에 4가지 메서드 요청을 처리해주고 있습니다. ", _jsx(_components.code, {
+        children: "api"
+      }), "를 만들고 ", _jsx(_components.code, {
+        children: "axios"
+      }), "로 나중에 프론트에서 만져주면 될 것 같다는 생각이 듭니다. 아직 익숙하지 않아서 ", _jsx(_components.strong, {
+        children: "방법만 알고 넘어가려"
+      }), "합니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["각 ", _jsx(_components.code, {
+        children: "path"
+      }), "별로 ", _jsx(_components.code, {
+        children: "class"
+      }), "를 만들고 ", _jsx(_components.code, {
+        children: "GET"
+      }), ", ", _jsx(_components.code, {
+        children: "POST"
+      }), ", ", _jsx(_components.code, {
+        children: "PUT"
+      }), ", ", _jsx(_components.code, {
+        children: "DELETE"
+      }), "를 따로 만들어 관리하면 직관적이라 관리할 때 용이 할 것 같습니다."]
+    }), "\n", _jsx(_components.h3, {
+      id: "rest_frameworkdecorates의-api_view-사용",
+      children: "rest_framework.decorates의 api_view 사용"
+    }), "\n", _jsxs(_components.p, {
+      children: ["현재 계속해서 사용중인 ", _jsx(_components.code, {
+        children: "api_view"
+      }), "입니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " django", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "shortcuts ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " redirect\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " rest_framework", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "decorators ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " api_view\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token decorator annotation punctuation",
+            children: "@api_view"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'GET'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'POST'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'PUT'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'DELETE'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "post_control"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " num", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "print"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "method", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "if"
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'GET'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        post ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " get_object_or_404", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "Board", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " num", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), "num", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        context ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["            ", _jsx(_components.span, {
+            className: "token string",
+            children: "'post'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " post\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_control.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "elif"
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'POST'"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "and"
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "POST", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'_method'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'delete'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        board ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " Board", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "objects", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "get", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "num", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), "num", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        board", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "delete", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["        ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " redirect", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'post_list'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "elif"
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'DELETE'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ... axios, ajax로 요청보낼 때 등등"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["현재 게시판을 만들고 있는 ", _jsx(_components.code, {
+        children: "views.py"
+      }), "의 일부인데요. ", _jsx(_components.code, {
+        children: "request.POST"
+      }), "의 ", _jsx(_components.code, {
+        children: "QueryDict"
+      }), "에 담겨 전달되는 ", _jsx(_components.code, {
+        children: "_method"
+      }), "를 받아 분기문으로 처리하고 있습니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "이 방법 외에 아래의 방법도 있습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# ref - 포스팅 최하단 링크 참조 [Stackoverflow]"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TestView"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "View", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "dispatch"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "POST", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "get", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'_method'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "''"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "lower", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "if"
+          }), " method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'put'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "put", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "if"
+          }), " method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'delete'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "delete", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token builtin",
+            children: "super"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "TestView", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "dispatch", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "put"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "print"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"나는 %s입니다.\""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "%"
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "POST", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "get", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'_method'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "delete"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "*"
+          }), "args", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "**"
+          }), "kwargs", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "print"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"나는 %s입니다.\""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "%"
+          }), " self", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "POST", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "get", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'_method'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["여기까지 사용하는 형태만을 봤는데요. ", _jsx(_components.code, {
+        children: "class"
+      }), "로 ", _jsx(_components.code, {
+        children: "method"
+      }), "요청 처리를 하던, ", _jsx(_components.code, {
+        children: "api_view"
+      }), "로 처리하던 아직까지는 큰 차이점을 느끼지 못하겠습니다. 사용하다보면 더 좋은 방법이 있을테고 또 배워서 제 것으로 만들어야 겠지요."]
+    }), "\n", _jsx(_components.h3, {
+      id: "django-튜토리얼의-view-처리",
+      children: "django 튜토리얼의 view 처리"
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "url"
+      }), " 세팅은 처음에 이랬죠."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# blog/urls.py"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " django", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "urls ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " path\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " views\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["urlpatterns ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "path", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "''"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " views", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "post_list", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " name", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'post_list'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "path", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'/post/<int:num>'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " views", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "post_detail", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " name", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'post_detail'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["기존에 사용하던 ", _jsx(_components.code, {
+        children: "views.py"
+      }), " 방식은 아래와 같았습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-python",
+      children: _jsxs(_components.code, {
+        className: "language-python code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# views.py"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# ... 생략"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "post_list"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "if"
+          }), " request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "method ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'POST'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ... 저장, 삭제, 수정 등"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_list.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "else"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ... 읽기"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_list.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "def"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "post_detail"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ... 읽기"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " render", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "request", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "'blog/post_list.html'"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " context", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["이제 각각의 차이점이 조금씩 보이기 시작합니다. ", _jsx(_components.code, {
+        children: "method"
+      }), "처리하는 것도 많이 부족하니 찾아봐야하고, 패턴에 대해서도 공부를 해야할 것 같습니다. ", _jsx(_components.code, {
+        children: "django"
+      }), "에서는 ", _jsx(_components.code, {
+        children: "mvc"
+      }), "패턴이 아닌 ", _jsx(_components.code, {
+        children: "mtv"
+      }), "나 ", _jsx(_components.code, {
+        children: "mvvm"
+      }), "패턴도 있다고 하니 다음에 다루어 볼 생각입니다."]
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsx(_components.p, {
+      children: "📚 함께 보면 좋은 내용"
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/36455189/put-and-delete-django",
+        children: "Stackoverflow :: PUT and DELETE Django"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://docs.djangoproject.com/en/4.0/topics/db/queries/",
+        children: "Django :: Documentation"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://www.django-rest-framework.org/api-guide/views/#api_view",
+        children: "Django REST framework :: api_view"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://www.bezkoder.com/django-rest-api/",
+        children: "BezKoder :: Django: POST, PUT, GET, DELETE requests example | Rest Apis"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://naon.me/posts/til57",
+        children: "naon님 :: Django Rest Framework 활용하기 2 - @api_view"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://eunjin3786.tistory.com/133",
+        children: "eungding님 :: HTTP Request를 받아서 응답해주기 (GET, POST, PUT, DELETE)"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://parksunwoo.github.io/django/2020/12/25/api-rest-framework-view.html",
+        children: "Sunwoo Park님 :: API 그리고 Django REST framework View들 비교하기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://ssungkang.tistory.com/entry/DjangoCross-Site-Request-Forgery-csrf-%EA%B3%B5%EA%B2%A9%EA%B3%BC-%EB%8C%80%EC%9D%91",
+        children: "ssung.k님 :: Cross Site Request Forgery, csrf 공격과 대응"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://woolbro.tistory.com/98",
+        children: "woolbro님 :: 장고 (Django)를 사용한 CRUD 예제 만들기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://velog.io/@new_wisdom/django-4-Django%EB%A1%9C-CRUD%ED%95%98%EA%B8%B0",
+        children: "new_wisdom님 :: #4 Django로 CRUD하기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://d-yong.tistory.com/61",
+        children: "d-yong님 :: 간단한 REST API 서버 만들기4 - Class Based View에서 POST, GET, PUT, DELETE 구현"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://velog.io/@swhan9404/django-rest-api-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8C%93%EA%B8%80-%EC%8B%A4%EC%8A%B5",
+        children: "swhan9404님 :: django rest api 게시글, 댓글 실습"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"[DJANGO] Django 서버를 만들자 02\",\"description\":\"Django MySQL연결과 Rest framework\\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합니다.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/blog/django-server02/\",\"image\":\"https://kkn1125.github.io/assets/images/post/covers/TIL-django.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2022-03-02T15:54:40.000Z\",\"dateModified\":\"2023-09-05T13:14:25.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"전체 글\",\"item\":\"https://kkn1125.github.io/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"[DJANGO] Django 서버를 만들자 02\",\"item\":\"https://kkn1125.github.io/blog/django-server02/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/django-server02/","title":"[DJANGO] Django 서버를 만들자 02","date":"2022-03-02 15:54:40 +0000","modified":"2023-09-05 13:14:25 +0000","author":"Kimson","description":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합니다.","categories":["django"],"tags":["python","django","mysql","rest","til"],"image":"/assets/images/post/covers/TIL-django.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"f36d93ed-be79-822b-a14d-2dc000d1a5bb","type":"blog","nextPostId":"0e43ca99-545c-8726-aa95-03c4706e03eb","nextSource":"tag","sharedTag":"rest"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[DJANGO] Django 서버를 만들자 02 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"python, django, mysql, rest, til, django, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"django"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-03-02 15:54:40 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:14:25 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"django"}],["$","meta","18",{"name":"article:tag","content":"python, django, mysql, rest, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/django-server02/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[DJANGO] Django 서버를 만들자 02 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/django-server02/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-django.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[DJANGO] Django 서버를 만들자 02"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-03-02 15:54:40 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:14:25 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"django"}],["$","meta","36",{"property":"article:tag","content":"python"}],["$","meta","37",{"property":"article:tag","content":"django"}],["$","meta","38",{"property":"article:tag","content":"mysql"}],["$","meta","39",{"property":"article:tag","content":"rest"}],["$","meta","40",{"property":"article:tag","content":"til"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[DJANGO] Django 서버를 만들자 02 | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-django.png"}],"$L2d","$L2e","$L2f","$L30"],"error":null,"digest":"$undefined"}
-31:I[80622,[],"IconMark"]
-2d:["$","link","45",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
-2e:["$","link","46",{"rel":"icon","href":"/favicon/favicon.ico"}]
-2f:["$","link","47",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-30:["$","$L31","48",{}]
+a:{"metadata":[["$","title","0",{"children":"[DJANGO] Django 서버를 만들자 02 | devkimson"}],["$","meta","1",{"name":"description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"python, django, mysql, rest, til, django, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"django"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-03-02 15:54:40 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:14:25 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"django"}],["$","meta","18",{"name":"article:tag","content":"python, django, mysql, rest, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/django-server02/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[DJANGO] Django 서버를 만들자 02 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/django-server02/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-django.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[DJANGO] Django 서버를 만들자 02"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-03-02 15:54:40 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:14:25 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"django"}],["$","meta","36",{"property":"article:tag","content":"python"}],["$","meta","37",{"property":"article:tag","content":"django"}],["$","meta","38",{"property":"article:tag","content":"mysql"}],["$","meta","39",{"property":"article:tag","content":"rest"}],["$","meta","40",{"property":"article:tag","content":"til"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[DJANGO] Django 서버를 만들자 02 | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"Django MySQL연결과 Rest framework\n이번 포스팅은 데이터베이스 연결과 rest api를 사용하는 것에 대해 기록하려합니다.\ndb는 spring을 다룰 때도 mysql을 사용했었기 때문에 익숙한 것을 선택했구요. spring에서 사용했던 `put`과 `delete` method를 사용하기 위해 `rest_framework.decorate`를 사용하려합..."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-django.png"}],"$L1b","$L1c","$L1d","$L1e"],"error":null,"digest":"$undefined"}
+1f:I[80622,[],"IconMark"]
+1b:["$","link","45",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
+1c:["$","link","46",{"rel":"icon","href":"/favicon/favicon.ico"}]
+1d:["$","link","47",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1e:["$","$L1f","48",{}]
 f:"$a:metadata"

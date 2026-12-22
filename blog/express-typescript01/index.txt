@@ -7,49 +7,1605 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","express-typescript01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","express-typescript01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","express-typescript01","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"express-typescript01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"express-typescript01"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","express-typescript01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","express-typescript01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","express-typescript01","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+1a:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"express-typescript01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+19:T4db,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"[EXPRESS] Express + Typescript 환경 구축 01","description":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig.json에서 target과 module, ts-node 설정이 필요합니다.","mainEntityOfPage":"https://kkn1125.github.io/blog/express-typescript01/","image":"https://kkn1125.github.io/assets/images/post/covers/TIL-express.png","author":{"@type":"Person","name":"Kimson"},"datePublished":"2022-09-04T16:50:12.000Z","dateModified":"2023-09-05T13:19:27.000Z"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://kkn1125.github.io/"},{"@type":"ListItem","position":2,"name":"전체 글","item":"https://kkn1125.github.io/blog/"},{"@type":"ListItem","position":3,"name":"[EXPRESS] Express + Typescript 환경 구축 01","item":"https://kkn1125.github.io/blog/express-typescript01/"}]}]}1b:Tf864,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    br: "br",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    h4: "h4",
+    hr: "hr",
+    img: "img",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    strong: "strong",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "express--typescript-환경-구축-기록",
+      children: "Express + Typescript 환경 구축 기록"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "개발환경",
+      children: "개발환경"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "✳️는 필수 입니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "아래의 리스트는 제가 현재 기존에 있던 프로젝트를 expres로 변경하면서 적용한 내용입니다. 굳이 따라 할 필요는 없으니 포스팅에서 꼭 필요한 것만 체크해두겠습니다."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["프론트", "\n", _jsxs(_components.ol, {
+          children: ["\n", _jsx(_components.li, {
+            children: "react (typescript) ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "mui (UI 컴포넌트 라이브러리)"
+          }), "\n", _jsx(_components.li, {
+            children: "react-router-dom (SPA)"
+          }), "\n", _jsx(_components.li, {
+            children: "yup + formik (이 둘은 거의 짝지)"
+          }), "\n", _jsx(_components.li, {
+            children: "axios (비동기통신) ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "aos (애니메이션 효과를 위함)"
+          }), "\n", _jsx(_components.li, {
+            children: "http-proxy-middleware (cors에러 대응) ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "react-helmet"
+          }), "\n"]
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["백앤드", "\n", _jsxs(_components.ol, {
+          children: ["\n", _jsx(_components.li, {
+            children: "express ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "sse (실시간 상태 관리 - 공부를 위함)"
+          }), "\n", _jsx(_components.li, {
+            children: "jwt (로그인 구현)"
+          }), "\n", _jsx(_components.li, {
+            children: "bcrypt (비밀번호 암호화)"
+          }), "\n", _jsx(_components.li, {
+            children: "axios"
+          }), "\n", _jsx(_components.li, {
+            children: "mysql (db) ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "ts-node ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "tslint ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "nodemon"
+          }), "\n", _jsx(_components.li, {
+            children: "tslib ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "body-parser (클라이언트 측 api요청 시 request body를 파싱하기 위함) ✳️"
+          }), "\n", _jsx(_components.li, {
+            children: "cors ✳️"
+          }), "\n"]
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["브라우저", "\n", _jsxs(_components.ol, {
+          children: ["\n", _jsx(_components.li, {
+            children: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+          }), "\n", _jsx(_components.li, {
+            children: "AppleWebKit/537.36 (KHTML, like Gecko)"
+          }), "\n", _jsx(_components.li, {
+            children: "Chrome/105.0.0.0 Safari/537.36"
+          }), "\n"]
+        }), "\n"]
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "파일-구조",
+      children: "파일 구조"
+    }), "\n", _jsx(_components.p, {
+      children: "파일 구조는 다음과 같습니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/188854754-9e16f266-2450-4522-93cf-4c2d526b8f5a.png",
+        alt: "file tree by tree parser"
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "express-설정",
+      children: "Express 설정"
+    }), "\n", _jsx(_components.p, {
+      children: "파일구조에서 보듯이 서버와 클라이언트 디렉토리를 따로 두었습니다. 제가 아직 모르는게 많기 때문에 굳이 안해도 되는 부분이 있을 수 있으니 양해바랍니다 🙇‍♂️"
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "express"
+      }), "를 저번 주부터 사용해보았는데요, 기존에 자바스크립트를 쭉 써와서인지 크게 어려운 부분은 없었습니다. 다만, 디자인 패턴이 있을텐데 이렇게 하는게 맞는지도 스스로 의문을 가집니다."]
+    }), "\n", _jsx("hr", {}), "\n", _jsxs(_components.p, {
+      children: ["먼저 말씀을 드리자면 구축하고자 하는 ", _jsx(_components.code, {
+        children: "express"
+      }), " 환경은 ", _jsx(_components.code, {
+        children: "typescript"
+      }), "를 사용해서 빌드하는 것이며, ", _jsxs(_components.strong, {
+        children: [_jsx(_components.code, {
+          children: "commonjs(require)"
+        }), "가 아닌 ", _jsx(_components.code, {
+          children: "esm(import/export)"
+        }), "로 빌드하는 방법이니 꼭 참고 바랍니다."]
+      })]
+    }), "\n", _jsxs(_components.p, {
+      children: ["우선 루트되는 디렉토리를 하나 생성하고, ", _jsx(_components.code, {
+        children: "client"
+      }), "와 ", _jsx(_components.code, {
+        children: "server"
+      }), "라는 이름으로 폴더를 생성합니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "mkdir"
+          }), " project_root/", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "client,server", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 콤마 다음 붙여써야 제대로 됩니다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["루트 디렉토리에서 ", _jsx(_components.code, {
+        children: "npm"
+      }), "을 초기화 해줍니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "npm"
+          }), " init ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-y"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["그 다음 ", _jsx(_components.code, {
+        children: "concurrently"
+      }), "를 설치하여 이후에 루트 디렉토리에서 모든 명령을 내릴 수 있도록 작성 할 겁니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "yarn"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "add"
+          }), " concurrently\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# or"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "npm"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " concurrently ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--save"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.pre, {
+      className: "language-json",
+      children: _jsxs(_components.code, {
+        className: "language-json code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// package.json"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"name\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"halmi\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"version\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"1.0.0\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"description\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"main\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"index.js\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"scripts\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"build:server\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"cd server/ && yarn build\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"build:client\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"cd client/ && yarn build\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"build\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"concurrently --kill-others-on-fail \\\"yarn build:server\\\" \\\"yarn build:client\\\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"start:server\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"cd server/ && yarn start\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"start:client\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"cd client/ && yarn start\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"start\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"concurrently --kill-others-on-fail \\\"yarn start:server\\\" \\\"yarn start:client\\\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"clean\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"rm -rf build/\""
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"keywords\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"author\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"license\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"ISC\""
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["이렇게 설정하고 서버 디렉토리로 가서 ", _jsx(_components.code, {
+        children: "npm"
+      }), "과 ", _jsx(_components.code, {
+        children: "tsc"
+      }), "를 초기화하고 필요한 라이브러리를 받습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "npm"
+          }), " init ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-y"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "&&"
+          }), " tsc ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--init"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "yarn"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "add"
+          }), " tslib mysql dotenv cors body-parser bcrypt\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "yarn"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "add"
+          }), " ts-node express typescript nodemon @types/bcrypt @types/express @types/node ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-D"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "node"
+      }), "에서 ", _jsx(_components.code, {
+        children: "commonjs"
+      }), "를 사용하는데 ", _jsx(_components.code, {
+        children: "import"
+      }), " 구문을 사용하기위해 몇 가지 설정이 필요합니다. ", _jsx(_components.code, {
+        children: "package.json"
+      }), "에서 ", _jsx(_components.code, {
+        children: "type"
+      }), "필드에 ", _jsx(_components.code, {
+        children: "module"
+      }), "을 추가해야합니다. 그리고 ", _jsx(_components.code, {
+        children: "tsconfig.json"
+      }), "에서 ", _jsx(_components.code, {
+        children: "target"
+      }), "과 ", _jsx(_components.code, {
+        children: "module"
+      }), ", ", _jsx(_components.code, {
+        children: "ts-node"
+      }), " 설정이 필요합니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-json",
+      children: _jsxs(_components.code, {
+        className: "language-json code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// package.json"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"name\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"my_server\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"version\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"5.0.0\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"private\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"main\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"build/index.js\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"type\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"module\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// default 값은 commonjs입니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"scripts\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"prebuild\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"tslint -c tslint.json -p tsconfig.json --fix\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"build\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"rm -rf ./build/ && tsc --project .\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"clean\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"rm -rf build/\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"start\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"nodemon --watch ./ --exec \\\"npx\\\" \\\"ts-node\\\" index.ts\""
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// ..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "type"
+      }), "을 설정하는 이유는 앞서 말한 ", _jsx(_components.code, {
+        children: "import/export"
+      }), "를 사용하기 위해 설정합니다. ", _jsx(_components.code, {
+        children: "pre*"
+      }), "는 ", _jsx(_components.code, {
+        children: "*"
+      }), "표시를 실행하기 전에 먼저 실행됩니다. ", _jsx(_components.code, {
+        children: "prebuild"
+      }), "는 빌드 하기 전에 타입 검사를 합니다. 그리고 빌드를 실행하게 되는데 기존 빌드 디렉토리를 지워주지 않으면 하위 폴더로 중복 생성되기 때문에 지워주고 컴파일 하도록 설정합니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-json",
+      children: _jsxs(_components.code, {
+        className: "language-json code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// tsconfig.json"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"compileOptions\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "//..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"ts-node\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"esm\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "target"
+        }), " : 사용할 문법"]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "module"
+        }), " : commonjs = require / esnext = import, export"]
+      }), "\n", _jsx(_components.li, {
+        children: "ts-node > esm : esm 활성화"
+      }), "\n"]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "빌드 방법은 다음 편에서 다룰 예정입니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "reacttypescript-설정",
+      children: "React(TypeScript) 설정"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: [_jsx(_components.a, {
+          href: "https://github.com/mui/material-ui/tree/master/examples/create-react-app-with-typescript",
+          children: "MUI::react-typescript template"
+        }), "을 받아 사용했습니다."]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "설치하는 명령줄은 위 링크에 소개 되어있는데로 진행하면 됩니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "curl"
+          }), " https://codeload.github.com/mui/material-ui/tar.gz/master ", _jsx(_components.span, {
+            className: "token operator",
+            children: "|"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "tar"
+          }), " ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-xz"
+          }), " ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--strip"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token number",
+            children: "2"
+          }), " material-ui-master/examples/create-react-app-with-typescript\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token builtin class-name",
+            children: "cd"
+          }), " create-react-app-with-typescript\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["만일, ", _jsx(_components.code, {
+        children: "mui"
+      }), "를 사용하지 않는 분은 ", _jsx(_components.code, {
+        children: "cra"
+      }), "의 ", _jsx(_components.code, {
+        children: "typescript template"
+      }), "을 사용하시면 됩니다."]
+    }), "\n", _jsx(_components.h2, {
+      id: "겪었던-문제-상황",
+      children: "겪었던 문제 상황"
+    }), "\n", _jsx(_components.h3, {
+      id: "ts-node-관련-에러",
+      children: "ts-node 관련 에러"
+    }), "\n", _jsx(_components.p, {
+      children: "이렇게 설정 함에도 불구하고 에러가 발생하는데 내용은 다음과 같습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-text",
+      children: _jsxs(_components.code, {
+        className: "language-text code-highlight",
+        children: [_jsx(_components.span, {
+          className: "code-line",
+          children: "[0] C:\\kimson\\fake_path\\intellij\\my_express\\node_modules\\ts-node\\dist-raw\\no\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "de-internal-modules-esm-resolve.js:366\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     throw new ERR_MODULE_NOT_FOUND(\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]           ^\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0] CustomError: Cannot find module 'C:\\kimson\\fake_path\\intellij\\my_express\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\\server\\restController\\memberRestController' imported from C:\\kimson\\fake_path\\in\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "tellij\\my_express\\server\\index.ts\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at finalizeResolution (C:\\kimson\\fake_path\\intellij\\my_express\\node_\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "modules\\ts-node\\dist-raw\\node-internal-modules-esm-resolve.js:366:11)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at moduleResolve (C:\\kimson\\fake_path\\intellij\\my_express\\node_modul\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "es\\ts-node\\dist-raw\\node-internal-modules-esm-resolve.js:801:10)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at Object.defaultResolve (C:\\kimson\\fake_path\\intellij\\my_express\\no\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "de_modules\\ts-node\\dist-raw\\node-internal-modules-esm-resolve.js:912:11)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at C:\\kimson\\fake_path\\intellij\\my_express\\node_modules\\ts-node\\src\\\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "esm.ts:218:35\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at entrypointFallback (C:\\kimson\\fake_path\\intellij\\my_express\\node_\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "modules\\ts-node\\src\\esm.ts:168:34)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at C:\\kimson\\fake_path\\intellij\\my_express\\node_modules\\ts-node\\src\\\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "esm.ts:217:14\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at addShortCircuitFlag (C:\\kimson\\fake_path\\intellij\\my_express\\node\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "_modules\\ts-node\\src\\esm.ts:409:21)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at resolve (C:\\kimson\\fake_path\\intellij\\my_express\\node_modules\\ts-\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "node\\src\\esm.ts:197:12)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at resolve (C:\\kimson\\fake_path\\intellij\\my_express\\node_modules\\ts-\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "node\\src\\child\\child-loader.ts:15:39)\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "[0]     at ESMLoader.resolve (node:internal/modules/esm/loader:580:30)\n"
+        })]
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "원인-및-해결",
+      children: "원인 및 해결"
+    }), "\n", _jsx(_components.pre, {
+      className: "language-typescript",
+      children: _jsxs(_components.code, {
+        className: "language-typescript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " express ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"express\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " cors ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"cors\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " bodyParser ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"body-parser\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " path ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"path\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " members ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"./restController/memberRestController.js\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " db ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"./db/mysqlDatabase\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " dotenv ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "from"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"dotenv\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["dotenv", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "config"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), " ", _jsx(_components.span, {
+            className: "token constant",
+            children: "PORT"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token constant",
+            children: "HOST"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " process", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "env", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " app ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "express"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["app", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "use"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "cors"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["app", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "use"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "express", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "json"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["app", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "use"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "express", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "urlencoded"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), " extended", _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// member restController"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["app", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "use"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"/api\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " members", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["app", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "listen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token constant",
+            children: "PORT"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "=>"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token builtin",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "debug"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token template-string",
+            children: [_jsx(_components.span, {
+              className: "token template-punctuation string",
+              children: "`"
+            }), _jsx(_components.span, {
+              className: "token string",
+              children: "app listening on port http://"
+            }), _jsxs(_components.span, {
+              className: "token interpolation",
+              children: [_jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "${"
+              }), _jsx(_components.span, {
+                className: "token constant",
+                children: "HOST"
+              }), _jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "}"
+              })]
+            }), _jsx(_components.span, {
+              className: "token string",
+              children: ":"
+            }), _jsxs(_components.span, {
+              className: "token interpolation",
+              children: [_jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "${"
+              }), _jsx(_components.span, {
+                className: "token constant",
+                children: "PORT"
+              }), _jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "}"
+              })]
+            }), _jsx(_components.span, {
+              className: "token template-punctuation string",
+              children: "`"
+            })]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["위 코드는 프로젝트 코드 일부 입니다. 에러 내용에서 라인 4를 보면 ", _jsx(_components.code, {
+        children: "import"
+      }), "하는데 모듈을 찾지 못한다고 합니다. 자세히 보면 다른 노드 모듈은 로드가 되지만 로컬 파일이 로드되지 않습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["혹시나 ", _jsx(_components.code, {
+        children: "ts-node"
+      }), "에 의해서 파싱되어 실행되는 것이라면 확장자 문제인가 싶어서 찾아보니 아니나 다를까 ", _jsx(_components.code, {
+        children: "import ... from ..."
+      }), " 에서 모듈 위치에 확장자명을 표기하되 ", _jsx(_components.code, {
+        children: "js"
+      }), "로 표기해야 정상 작동이 됩니다."]
+    }), "\n", _jsx(_components.h3, {
+      id: "module-importexport-방식-build-안되는-문제",
+      children: "module import/export 방식 build 안되는 문제"
+    }), "\n", _jsx(_components.p, {
+      children: "몇 시간 삽질하다가 알아낸 해결 방법은 아래와 같습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-json",
+      children: _jsxs(_components.code, {
+        className: "language-json code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// tsconfig.json"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"compilerOptions\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "//..,"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token property",
+            children: "\"noEmit\""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "false"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// module을 esnext로 설정 하면 noemit이 true일 때 ts build가 되지 않음"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["아마도 위의 에러는 ", _jsx(_components.code, {
+        children: "module"
+      }), "을 ", _jsx(_components.code, {
+        children: "esnext"
+      }), "로 하여 생기는 문제로 판단됩니다. ", _jsx(_components.code, {
+        children: "module"
+      }), "을 ", _jsx(_components.code, {
+        children: "esnext"
+      }), "로 설정하고 빌드하고자 하면 ", _jsx(_components.code, {
+        children: "import"
+      }), "하는 위치를 제대로 찾지 못합니다. 위 설정대로 저장하고 ", _jsx(_components.code, {
+        children: "tsc"
+      }), "하면 정상적으로 작동합니다."]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["참고한 페이지는 아래 링크로 남겨두었습니다.", _jsx(_components.br, {}), "\n", "에러 상황이 더 많습니다. 계속해서 추가하면서 업데이트 하고 있습니다."]
+      }), "\n"]
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsx(_components.p, {
+      children: "📚 함께 보면 좋은 내용"
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://velog.io/@woongbeee/Typescript%EB%A5%BC-Node.js-%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%ED%95%A0-%EB%95%8C-ts-node-%EC%98%A4%EB%A5%98",
+        children: "woongbeee님 블로그::Typescript를 Node.js 에서 실행할 때, ts-node 오류"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://devblog.kakaostyle.com/ko/2022-04-09-1-esm-problem/",
+        children: "Simon님 블로그::ESM 삽질기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://github.com/TypeStrong/ts-node/issues/935",
+        children: "ts-node github repository::ts-node fails when ES Modules are in the dependency graph in Node.js 13+ #935"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/53803534/webpack-cannot-find-module-for-module-esnext",
+        children: "Stackoverflow::Webpack \"Cannot find module\" for \"module\":\"esnext\""
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://khalilstemmler.com/blogs/typescript/absolute-file-path/",
+        children: "khalilstemmler::How to Import Modules using Absolute File Paths with TypeScript"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://medium.com/@fmoessle/typescript-paths-with-ts-node-ts-node-dev-and-jest-671deacf6428",
+        children: "Florian Mößle::Typescript paths with ts-node, ts-node-dev, and jest"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/51610583/ts-node-ignores-d-ts-files-while-tsc-successfully-compiles-the-project",
+        children: "Stackoverflow::ts-node ignores d.ts files while tsc successfully compiles the project"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/37377731/extend-express-request-object-using-typescript",
+        children: "Stackoverflow::Extend Express Request object using Typescript"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/16157839/typescript-this-inside-a-class-method",
+        children: "Stackoverflow::Typescript \"this\" inside a class method"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],["$","$L1a",null,{"source":{"compiledSource":"$1b","frontmatter":{"slug":"/express-typescript01/","title":"[EXPRESS] Express + Typescript 환경 구축 01","date":"2022-09-04 16:50:12 +0000","modified":"2023-09-05 13:19:27 +0000","author":"Kimson","description":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig.json에서 target과 module, ts-node 설정이 필요합니다.","categories":["deploy"],"tags":["express","typescript","esm","react","til"],"image":"/assets/images/post/covers/TIL-express.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"e86be785-9401-8236-ac11-4274097c7f7c","type":"blog","nextPostId":"63a98be3-2782-87ac-a30e-680c40b4971e","nextSource":"tag","sharedTag":"esm"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"express, typescript, esm, react, til, deploy, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"deploy"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-09-04 16:50:12 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:19:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"deploy"}],["$","meta","18",{"name":"article:tag","content":"express, typescript, esm, react, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/express-typescript01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/express-typescript01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-express.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[EXPRESS] Express + Typescript 환경 구축 01"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-09-04 16:50:12 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:19:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"deploy"}],["$","meta","36",{"property":"article:tag","content":"express"}],["$","meta","37",{"property":"article:tag","content":"typescript"}],["$","meta","38",{"property":"article:tag","content":"esm"}],["$","meta","39",{"property":"article:tag","content":"react"}],["$","meta","40",{"property":"article:tag","content":"til"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],"$L2d","$L2e","$L2f","$L30","$L31"],"error":null,"digest":"$undefined"}
-32:I[80622,[],"IconMark"]
-2d:["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-express.png"}]
-2e:["$","link","45",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
-2f:["$","link","46",{"rel":"icon","href":"/favicon/favicon.ico"}]
-30:["$","link","47",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-31:["$","$L32","48",{}]
+a:{"metadata":[["$","title","0",{"children":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson"}],["$","meta","1",{"name":"description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"express, typescript, esm, react, til, deploy, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"deploy"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-09-04 16:50:12 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:19:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"deploy"}],["$","meta","18",{"name":"article:tag","content":"express, typescript, esm, react, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/express-typescript01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/express-typescript01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-express.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[EXPRESS] Express + Typescript 환경 구축 01"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-09-04 16:50:12 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:19:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"deploy"}],["$","meta","36",{"property":"article:tag","content":"express"}],["$","meta","37",{"property":"article:tag","content":"typescript"}],["$","meta","38",{"property":"article:tag","content":"esm"}],["$","meta","39",{"property":"article:tag","content":"react"}],["$","meta","40",{"property":"article:tag","content":"til"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[EXPRESS] Express + Typescript 환경 구축 01 | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"Express + Typescript 환경 구축 기록 spring boot로 작성된 프로젝트를 express로 변경하는 중에 발생한 에러를 중심으로 기록합니다.\n설정\nnode에서 commonjs를 사용하는데 import 구문을 사용하기위해 몇 가지 설정이 필요합니다. package.json에서 `type`필드에 `module`을 추가해야합니다. 그리고 tsconfig..."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-express.png"}],"$L1c","$L1d","$L1e","$L1f"],"error":null,"digest":"$undefined"}
+20:I[80622,[],"IconMark"]
+1c:["$","link","45",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
+1d:["$","link","46",{"rel":"icon","href":"/favicon/favicon.ico"}]
+1e:["$","link","47",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1f:["$","$L20","48",{}]
 f:"$a:metadata"

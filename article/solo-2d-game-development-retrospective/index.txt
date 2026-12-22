@@ -7,46 +7,325 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","article","solo-2d-game-development-retrospective",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","solo-2d-game-development-retrospective","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","solo-2d-game-development-retrospective","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","3042","static/chunks/app/article/%5Bslug%5D/layout-50845a8e6b5b7c4f.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","4225","static/chunks/app/article/%5Bslug%5D/page-ca03c7f36f8b3050.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"article","slug":"solo-2d-game-development-retrospective","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"article","slug":"solo-2d-game-development-retrospective"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","article","solo-2d-game-development-retrospective",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","solo-2d-game-development-retrospective","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","solo-2d-game-development-retrospective","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","3042","static/chunks/app/article/%5Bslug%5D/layout-5765e04016610427.js"],"default"]
+19:I[59371,["4225","static/chunks/app/article/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"article","slug":"solo-2d-game-development-retrospective","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:T77c4,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    code: "code",
+    h2: "h2",
+    h3: "h3",
+    img: "img",
+    p: "p",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.p, {
+      children: "이전 회사에서 엄마와 아이들이 웹에서 함께 교육을 듣고, 게임 속 캐릭터처럼 움직이며 채팅하는 프로젝트를 진행한 적이 있다."
+    }), "\n", _jsx(_components.p, {
+      children: "당시에는 three.js를 이용한 3D 게임 형태였다. 그래픽 디자이너와 함께 맵을 디자인하고, 좌표를 주고받는 패킷의 용량과 서버 부하를 줄이는 방법을 고민했다. 소켓 서버를 맡아 게임 내 상호작용을 구현하고, 동시 접속 부하 테스트와 TCP 서버 구축, 릴레이 서버 자동 증설 작업도 했다."
+    }), "\n", _jsx(_components.p, {
+      children: "야근도 꽤 많았지만 즐겁게 일했던 기억이 남아 있다. 프로젝트에 애착이 있었고, 함께하던 팀원들도 좋은 사람들이라 피곤한 줄 몰랐다."
+    }), "\n", _jsx(_components.p, {
+      children: "그때 소켓 서버를 개발하며 얻은 기술과 지식으로 나도 게임을 만들어 보고 싶어졌다. 게임 개발 경험이 부족하고 3D를 다루는 일도 어렵게 느껴져, 비교적 손이 덜 갈 것 같은 2D를 선택했다. 물론 지금은 손이 더 가는 것 같지만 말이다."
+    }), "\n", _jsx(_components.h2, {
+      id: "1-게임-엔진을-만드는-일에서-시작했다",
+      children: "1. 게임 엔진을 만드는 일에서 시작했다"
+    }), "\n", _jsxs(_components.p, {
+      children: ["처음에는 게임 엔진을 만들어 오픈 소스로 기여하고 싶었다. 그래서 특정 게임에만 묶이지 않도록 라이브러리 형태로 구조를 설계했다. 이전에 ", _jsx(_components.a, {
+        href: "https://anyrequest.github.io/typoz/",
+        children: "Typoz"
+      }), "를 개발하면서 라이브러리 구조와 배포, 환경별 호환성을 다뤄 본 경험이 있어 프로젝트의 틀을 잡는 일은 익숙했다."]
+    }), "\n", _jsx(_components.p, {
+      children: "어려운 부분은 게임 엔진 안에 무엇을 넣고, 각 요소를 어떻게 연결할지 정하는 일이었다. 맵의 바탕이 되는 타일, 그 위에 놓이는 유닛과 오브젝트, 캔버스 렌더링 비용을 줄이기 위한 레이어 분리부터 고민해야 했다."
+    }), "\n", _jsx(_components.p, {
+      children: "최소한의 구조로 시작하려고 해도 서로 맞물리는 부분이 많았다. 캐릭터를 맵에 배치하면 이동과 충돌을 생각해야 하고, 나무나 건물을 추가하면 캐릭터와 겹칠 때의 표시 순서와 상호작용을 정해야 했다. 화면에 하나를 더 그리는 일이 새로운 규칙을 추가하는 일로 이어졌다."
+    }), "\n", _jsx(_components.p, {
+      children: "특히 오래 고민한 것은 유닛의 범위였다. 플레이어와 몬스터, NPC뿐 아니라 나무와 건물, 바닥에 떨어진 장비까지 같은 개념으로 다룰 수 있을까? 발사체도 유닛으로 등록하는 편이 좋을까? 상위 개념의 이름부터 공통으로 상속할 값과 개별적으로 확장할 기능까지 하나씩 정해야 했다."
+    }), "\n", _jsx(_components.p, {
+      children: "이런 고민은 실제 기능을 만들면서 더 구체적으로 바뀌었다. 발사체를 구현하고 퀘스트를 붙이는 과정에서, 처음 나눈 역할을 다시 조정해야 하는 상황도 생겼다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/initial/world/02-field-overview-0780cc0846.png",
+        alt: "초기 버전의 필드와 플레이어·몬스터 배치"
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "2-멀티플레이를-위한-구조와-패턴을-정했다",
+      children: "2. 멀티플레이를 위한 구조와 패턴을 정했다"
+    }), "\n", _jsxs(_components.p, {
+      children: ["초기에는 접속 규모가 크지 않을 것으로 예상해 서버당 인원을 20명으로 제한했다. 그동안 ", _jsx(_components.code, {
+        children: "uWebSockets.js"
+      }), "로 웹소켓을 다뤄 온 경험을 바탕으로, 20명이 동시에 움직이는 정도의 서버 부하는 처리할 수 있다고 판단했다."]
+    }), "\n", _jsx(_components.p, {
+      children: "클라이언트 성능도 함께 고려했다. 이전 작업에서는 인원이 늘어나면 사양이 낮은 기기에서 화면이 자주 버벅이는 경험을 했다. 당시 더미 테스트에서는 20명이 동시에 움직일 때 FPS가 비교적 유지되는 것으로 보여, 이를 초기 제한 인원으로 정했다."
+    }), "\n", _jsx(_components.p, {
+      children: "접속 공간은 어릴 때 했던 메이플스토리를 떠올리며 구성했다. 구역을 나누고 그 안에 채널을 두었다. 메이플스토리에서 스카니아 서버의 3채널을 선택하는 것과 비슷한 느낌을 생각했다."
+    }), "\n", _jsx(_components.h3, {
+      id: "어디까지-같은-상태를-공유할-것인가",
+      children: "어디까지 같은 상태를 공유할 것인가"
+    }), "\n", _jsx(_components.p, {
+      children: "멀티플레이를 만들면서 가장 많이 고민한 것은 유닛 정보를 어디까지 동기화할지였다. 플레이어마다 NPC와 몬스터를 따로 움직이게 하면 공유할 데이터는 줄어든다. 반면 같은 장소에 있는 사람들이 서로 다른 상황을 보게 될 수 있다."
+    }), "\n", _jsx(_components.p, {
+      children: "NPC의 위치와 행동, 몬스터의 방향, 플레이어의 체력과 착용 장비도 검토 대상이었다. 내가 어릴 때 했던 게임들을 떠올려 보니, 다른 사람이 장비를 바꾸면 내 화면에서도 보여야 자연스러웠다. 몬스터와 NPC의 위치나 방향도 함께 공유하는 쪽으로 생각을 정리했다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/initial/world/04-village-multiplayer-d83f6f2ec2.png",
+        alt: "초기 버전 마을에 함께 표시된 두 플레이어"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "채팅은 대화가 전달되는 범위를 나누었다. 전체 서버와 서버별·구역별·채널별·맵별 채팅을 구분하고, 특정 사용자에게만 보내는 귓속말도 추가했다. 같은 게임에 접속해 있어도 모든 메시지를 모두에게 전달할 필요는 없었다."
+    }), "\n", _jsx(_components.h3, {
+      id: "좌표보다-입력을-전달하는-방식",
+      children: "좌표보다 입력을 전달하는 방식"
+    }), "\n", _jsx(_components.p, {
+      children: "웹소켓으로 주고받는 데이터는 protobuf로 직렬화했다. 패킷 용량을 줄이기 위해서는 어떤 값을 전달할지도 함께 고민해야 했다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["좌표를 ", _jsx(_components.code, {
+        children: "<x>|<y>|<z>|<gaze>"
+      }), "처럼 축약해 보내 보기도 하고, 소수점 대신 정수로 전달해 보기도 했다. 내가 시도한 방식 중에서는 방향키 입력을 전달하고 서버에서 이동을 계산하는 방식이 전송량을 가장 많이 줄일 수 있었다."]
+    }), "\n", _jsx(_components.p, {
+      children: "클라이언트에서는 캐릭터의 위치를 먼저 계산해 렌더링했다. 서버의 응답을 기다리는 동안에도 이동이 이어져 보이도록 하기 위해서였다. 이동 키를 떼면 서버에서 계산한 좌표로 위치를 보정했다. 서버가 계산하는 위치와 사용자가 화면에서 보는 움직임을 함께 고려한 방식이었다."
+    }), "\n", _jsx(_components.p, {
+      children: "싱글 플레이와 멀티플레이를 모두 지원하기 위해 입력부터 화면에 반영하기까지의 처리도 나누었다. 키 입력, 이동 계산, 계산한 값의 적용이라는 세 단계로 구분하고, 모드에 따라 계산하는 부분을 달리했다."
+    }), "\n", _jsx(_components.p, {
+      children: "싱글 플레이에서는 로컬에서 계산한 결과를 사용하고, 멀티플레이에서는 서버와 주고받은 상태를 반영한다. 좌표와 방향을 실제 유닛에 적용하는 처리는 공통으로 사용했다. 모드가 바뀔 때마다 입력 처리와 화면 표시까지 따로 구현하는 일을 줄이고 싶었다."
+    }), "\n", _jsx(_components.h2, {
+      id: "3-유닛부터-타일까지-확장할-수-있는-구조를-만들었다",
+      children: "3. 유닛부터 타일까지 확장할 수 있는 구조를 만들었다"
+    }), "\n", _jsx(_components.p, {
+      children: "플레이어와 몬스터, NPC라는 이름으로 클래스를 나누는 일은 비교적 간단하다. 어려운 부분은 새로운 요소가 생겼을 때 기존 구조 안에서 어떤 역할을 맡길지 정하는 일이었다."
+    }), "\n", _jsx(_components.p, {
+      children: "나는 공통으로 필요한 값과 동작을 어디까지 상위 개념에 둘지 고민했다. 나무와 건물 같은 오브젝트, 바닥에 떨어진 장비, 날아가는 발사체까지 고려하면 겉으로 보이는 종류만으로 상속 구조를 정하기 어려웠다. 같은 화면에 놓이는 개체라도 필요한 처리와 유지되는 시간이 달랐다."
+    }), "\n", _jsx(_components.h3, {
+      id: "발사체의-역할을-다시-나눴다",
+      children: "발사체의 역할을 다시 나눴다"
+    }), "\n", _jsx(_components.p, {
+      children: "초기에는 발사체를 몬스터 타입으로 만들었다. 삼각함수로 발사 각도를 계산하고, 무기별로 발사 속도를 지정했다. 기존 몬스터의 피격 범위와 HP 감소 처리를 활용할 수 있어 처음 구현하기에는 편했다."
+    }), "\n", _jsx(_components.p, {
+      children: "문제는 발사체가 늘어날 때 드러났다. 공격할 때마다 게임 엔진에 등록되는 개체와 렌더링 대상이 증가했다. 발사체가 이동하면서 주변 대상을 감지하는 비용까지 더해져 프레임이 떨어졌다."
+    }), "\n", _jsx(_components.p, {
+      children: "그래서 발사체를 모션 이펙트로 분류했다. 화면에서는 날아가는 동작을 렌더링하고, 피격 판정은 발사체의 속도와 목표까지의 거리를 계산해 처리하도록 역할을 나누었다."
+    }), "\n", _jsx(_components.p, {
+      children: "이렇게 바꾼 뒤 발사체 때문에 몬스터 타입의 개체가 늘어나던 문제와 당시의 프레임 저하를 해결했다. 기존 타입을 재사용하면 빨리 만들 수 있었지만, 그 타입에 포함된 처리까지 함께 실행된다는 사실을 체감한 사례였다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/combat/02-magic-projectile-a9dbcebb3e.png",
+        alt: "숲 전투 중 표시되는 발사체와 마법 이펙트"
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "퀘스트를-관리하는-주체를-분리했다",
+      children: "퀘스트를 관리하는 주체를 분리했다"
+    }), "\n", _jsx(_components.p, {
+      children: "NPC와 퀘스트의 관계도 한 번에 정리되지 않았다. 대화만 하는 NPC도 있고, 상점만 운영하는 NPC도 있으며, 퀘스트를 제공하는 NPC도 필요했다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/10-npc-speech-bubble-settings-c90e96b025.png",
+        alt: "NPC의 상시 말풍선과 표시 간격·시간 설정"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["처음에는 ", _jsx(_components.code, {
+        children: "QuestFeature"
+      }), ", ", _jsx(_components.code, {
+        children: "TalkFeature"
+      }), ", ", _jsx(_components.code, {
+        children: "StoreFeature"
+      }), " 같은 인터페이스로 기능을 나누었다. 이를 바탕으로 NPC의 공통 구조를 만들고 ", _jsx(_components.code, {
+        children: "QuestNpc"
+      }), ", ", _jsx(_components.code, {
+        children: "StoreNpc"
+      }), "처럼 역할별 타입을 구분했다."]
+    }), "\n", _jsx(_components.p, {
+      children: "그러다 스토리를 생각하면서 다른 경우가 떠올랐다. 상점을 운영하는 NPC가 퀘스트를 제공할 수도 있고, 다른 NPC에게 받은 퀘스트의 중간 방문 대상이 될 수도 있었다. NPC의 종류만으로 퀘스트에서 맡을 역할을 정해 두면 이런 조합을 다루기 어려웠다."
+    }), "\n", _jsx(_components.p, {
+      children: "그래서 퀘스트 시스템을 별도로 두었다. NPC와 퀘스트를 각각 등록하고, 퀘스트 시스템이 퀘스트를 관리하면서 관련 NPC를 연결하도록 바꾸었다. NPC는 대화와 상점을 제공하고, 퀘스트의 진행 흐름은 별도 시스템에서 관리하는 방식이다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/08-npc-quest-dialogue-link-657578bdc8.png",
+        alt: "NPC에 퀘스트 단계별 대화를 연결하는 설정 화면"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이 구조에서는 상점 NPC도 퀘스트의 제공자나 중간 방문 대상이 될 수 있다. 기능을 추가할 때마다 새로운 NPC 타입을 만드는 부담도 줄일 수 있었다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/quests/01-quest-offer-f1d3efaac6.png",
+        alt: "NPC 대화에서 퀘스트를 수락하거나 거절하는 화면"
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "장비와-타일도-게임-규칙에-연결했다",
+      children: "장비와 타일도 게임 규칙에 연결했다"
+    }), "\n", _jsx(_components.p, {
+      children: "장비는 외형과 게임 동작이 함께 맞물리는 요소였다. 무기의 공격력과 공격 속도, 공격 범위는 전투 처리에 연결되고, 착용 상태는 화면 표시와 멀티플레이 동기화에도 영향을 준다. 바닥에 놓인 장비와 캐릭터가 착용한 장비를 어떻게 다룰지도 함께 고민해야 했다."
+    }), "\n", _jsx(_components.p, {
+      children: "타일도 지형의 종류와 배치에서 점차 역할이 늘어났다. 높이와 통행 여부를 다루고, 계단과 경사로로 층을 연결하면서 화면에 보이는 지형과 실제 이동 판정을 맞춰야 했다. 클라이언트와 서버가 같은 지형을 다르게 판단하지 않도록 충돌 계산을 공통으로 사용하는 작업도 이어졌다."
+    }), "\n", _jsx(_components.p, {
+      children: "게임에서 사용할 클래스를 하나씩 살펴보고, 실제로 조합했을 때 생길 수 있는 상황을 테스트하는 일이 중요하다는 것을 느꼈다. 특히 퀘스트와 NPC는 스토리 구상에 따라 관계가 달라져, 기능과 이야기를 함께 고민해야 했다."
+    }), "\n", _jsx(_components.h2, {
+      id: "4-에이전트로-리소스를-입히고-테스트-페이지를-만들었다",
+      children: "4. 에이전트로 리소스를 입히고 테스트 페이지를 만들었다"
+    }), "\n", _jsx(_components.p, {
+      children: "처음에는 네모 박스로 플레이어와 몬스터, NPC를 구분했다. 타일에는 색상만 표시하고 격자 가이드라인을 두었다. 동작을 확인하기에는 충분했지만, 알록달록한 도형만 계속 보고 있으니 재미가 없었다. 무엇보다 내가 지금 무엇을 만들고 있는지 실감이 잘 나지 않았다."
+    }), "\n", _jsx(_components.p, {
+      children: "도트 이미지를 제작해 본 경험이 없어 처음에는 무료 스프라이트 리소스를 사용했다. 화면이 게임처럼 보이기 시작하니 만드는 재미도 생겼다."
+    }), "\n", _jsx(_components.p, {
+      children: "그런데 내가 원하는 스토리와 콘셉트를 구체화할수록 리소스의 한계도 느껴졌다. 캐릭터와 오브젝트, 타일을 각각 구할 수 있어도 한 게임 안에서 자연스럽게 어울리는 모습이 필요했다."
+    }), "\n", _jsx(_components.h3, {
+      id: "이미지-생성-기준을-구체적으로-정했다",
+      children: "이미지 생성 기준을 구체적으로 정했다"
+    }), "\n", _jsx(_components.p, {
+      children: "에이전트로 리소스를 만들고 적용하기 위해 먼저 기준을 정리했다. 탑다운 게임의 모듈 구성과 오토타일링, 실내 가구 배치 규칙, 이미지의 기본 스타일을 상세하게 작성했다. 캐릭터의 비율과 기준이 될 레퍼런스 이미지도 정했다."
+    }), "\n", _jsx(_components.p, {
+      children: "이후에는 Pro 요금제의 토큰이 세 번 리셋될 때까지 이미지 생성에 매달렸다. 기본 규칙은 원근이 없는 직교 투영을 기준으로 동서남북 네 방향의 오브젝트를 만드는 것이었다."
+    }), "\n", _jsx(_components.p, {
+      children: "규칙을 적어 두어도 결과는 매번 달랐다. 어떤 이미지에는 원근이 들어갔고, 타일의 경계가 어긋나거나 지붕의 형태가 찌그러지기도 했다. 같은 기준으로 생성한 이미지도 실제로 이어 붙이거나 게임 화면에 놓으면 어색한 부분이 드러났다."
+    }), "\n", _jsx(_components.p, {
+      children: "건물은 특히 고민이 많았다. 종류가 늘어날 때마다 새로운 이미지를 만들고 충돌 영역까지 다시 정해야 했다. 이 과정에서 건물을 여러 파츠로 나누어 조립하는 방식도 실험하게 되었다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/01-village-overview-f9166aead1.png",
+        alt: "리소스를 적용한 고도화 버전의 마을과 캐릭터"
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "리소스를-적용하고-확인하는-과정을-만들었다",
+      children: "리소스를 적용하고 확인하는 과정을 만들었다"
+    }), "\n", _jsx(_components.p, {
+      children: "에이전트는 리소스 적용과 확인용 테스트 페이지를 만드는 작업에도 활용했다. 테스트 페이지와 미리보기에서는 타일의 연결 상태나 캐릭터의 방향별 모습, 장비와 신체 파츠가 합쳐지는 모습을 나누어 살펴볼 수 있었다."
+    }), "\n", _jsx(_components.p, {
+      children: "리소스 교체 작업에서는 원본과 내보낸 PNG를 비교하는 검사도 진행했다. 실제 게임과 에디터 화면에서는 캐릭터가 땅에 닿는 기준점, 파츠가 겹치는 순서, 방향에 따른 모습을 확인했다. 이미지 파일 자체의 검사와 화면에서의 확인을 함께 진행한 것이다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/04-object-interaction-settings-a9abef220a.png",
+        alt: "오브젝트의 기준점·충돌 영역과 상호작용 연결 설정"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "캐릭터가 움직이고 맵에 오브젝트가 하나씩 놓이기 시작하자, 도형으로 개발할 때는 잘 드러나지 않던 문제도 보였다. 오브젝트마다 충돌 영역이 달랐고, 가구와 장식이 늘어나면서 캐릭터의 이동이나 상호작용을 함께 조정해야 했다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/08-weapon-shop-layout-a1478b562f.png",
+        alt: "무기점 실내에 배치한 카운터·진열대·장식과 조명"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "처음부터 에디터를 만들 생각은 있었다. 다만 어디까지 플레이 로직을 구현한 뒤 에디터로 넘어갈지가 고민이었다. 맵과 가구, 장식, 조명이 늘어날수록 이런 요소를 직접 배치하고 확인할 도구의 필요성이 커졌다."
+    }), "\n", _jsx(_components.h2, {
+      id: "5-맵-에디터에서-콘텐츠-에디터로-넓혀-갔다",
+      children: "5. 맵 에디터에서 콘텐츠 에디터로 넓혀 갔다"
+    }), "\n", _jsx(_components.p, {
+      children: "처음에 생각한 에디터의 범위는 맵 편집까지였다. 지형을 칠하고 오브젝트를 배치할 수 있으면 맵을 만드는 일이 한결 편해질 것 같았다."
+    }), "\n", _jsx(_components.p, {
+      children: "맵 에디터에서는 지형 편집과 오토타일링, 오브젝트 이동과 회전, NPC·몬스터·포털 배치 등을 다루게 되었다. 편집한 맵은 공통 JSON 원본으로 관리하고, 게임과 서버가 같은 데이터를 읽도록 연결했다."
+    }), "\n", _jsx(_components.p, {
+      children: "미리보기에서도 실제 게임의 렌더링과 충돌 계산을 재사용했다. 에디터에서 배치한 위치와 게임에서 보이는 위치가 맞아야 했고, 집의 출입구나 포털을 옮겼을 때 이동도 함께 이어져야 했다. 통행 검사와 실제 게임에서의 이동 확인이 필요한 이유였다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/01-tile-palette-and-map-5e05130972.png",
+        alt: "World Studio의 타일 팔레트와 맵 편집 화면"
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "맵-배치에서-콘텐츠-설정으로",
+      children: "맵 배치에서 콘텐츠 설정으로"
+    }), "\n", _jsx(_components.p, {
+      children: "맵을 편집할 수 있게 되자 그 안에 들어갈 내용도 도구에서 관리하고 싶어졌다. NPC의 대사와 외형, 몬스터의 설정, 퀘스트의 진행 조건, 상점의 판매 목록을 각각 코드에서 수정하는 작업이 계속 생겼기 때문이다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/09-npc-dialogue-steps-4a22a3dcae.png",
+        alt: "NPC의 상호작용 대화를 스텝별로 편집하는 화면"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이후에는 NPC·몬스터·퀘스트·상점을 관리하는 편집 기능을 추가했다. NPC의 외형을 고르고 대화와 퀘스트, 상점을 연결할 수 있도록 했다. 퀘스트에서는 제공자와 진행 중 방문할 NPC, 수락 조건과 물품 제출·지급 흐름을 다루고, 상점에서는 판매 목록과 가격을 관리하도록 범위를 넓혔다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/ui/01-shop-and-inventory-22acd1ec0a.png",
+        alt: "게임에 적용된 상점 판매 목록과 아이템 정보·인벤토리"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "앞서 NPC와 퀘스트를 별도로 등록하도록 나눈 구조는 여기서도 도움이 되었다. 에디터는 각각의 내용을 편집하고, 이들이 어떤 관계로 연결되는지 설정하는 역할을 맡을 수 있었다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/03-quest-step-flow-5f05104142.png",
+        alt: "퀘스트의 수락·진행·최종 완료 단계와 경유 NPC 연결"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "편집 화면에서 값을 바꾸는 것과 게임에서 제대로 동작하는 것은 따로 확인해야 했다. 저장한 설정을 다시 불러오는 과정과 함께, 대표 퀘스트의 수락부터 진행·보상 수령까지 확인했다. 멀티플레이에서는 재접속 후 상태 복구와 중복 보상 방지도 검증했다."
+    }), "\n", _jsx(_components.p, {
+      children: "앞으로 편집 범위를 더 넓히고 싶은 부분도 있다. 오브젝트의 색상을 조정하거나 마스크로 변형해 리소스를 재활용하고, 몬스터의 등급과 출현 확률을 조정하는 기능을 생각하고 있다. 상점 사이의 물품 판매 제한과 가격 정책도 에디터에서 다루고 싶은 설정이다."
+    }), "\n", _jsx(_components.h3, {
+      id: "건물을-만드는-방식도-도구로-옮기고-싶었다",
+      children: "건물을 만드는 방식도 도구로 옮기고 싶었다"
+    }), "\n", _jsx(_components.p, {
+      children: "리소스를 만들면서 실험했던 건물 조립 방식도 에디터와 연결해 생각하게 되었다. 지붕과 기둥, 창문, 문, 주춧돌, 기초, 가새, 보 등을 파츠로 나누면 다양한 건물을 조합할 수 있을 것 같았다."
+    }), "\n", _jsx(_components.p, {
+      children: "설계사무소에서 일하던 때 모형을 깍두기처럼 깎아 가며 매스를 잡던 기억이 떠올랐다. 그때 하던 매스 설계 과정을 에디터에 넣기로 했다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/05-building-mass-floor-plan-a3bbc4b785.png",
+        alt: "건물 매스의 평면 배치와 동별 크기·용마루 방향 설정"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "구상한 흐름은 평면도의 외벽선을 기준으로 건물의 덩어리를 잡는 것에서 시작한다. 문과 창문의 위치를 정하고, 지붕의 용마루 방향과 지붕이 겹치는 부분을 고려한다. 먼저 리소스를 입히지 않은 와이어프레임으로 탑다운 뷰에서의 형태를 확인하는 방식이다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/06-building-roof-and-frame-preview-8657992e39.png",
+        alt: "조립식 건물의 지붕·구조 프레임과 충돌 기준선 미리보기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "매스 계획이 끝나면 건물 리소스로 등록하고 벽과 기와, 창문, 문 등의 이미지를 배치하는 흐름을 생각했다. 건물의 형태를 정하는 과정과 외형을 입히는 과정을 나누어 보고 싶었다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world-studio/07-building-materials-and-color-2cb5a55ac6.png",
+        alt: "건물 파츠의 재질·스타일 선택과 색상 편집"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "하지만 복잡한 구조물을 만들기 위해 커스터마이징 할수록 이미지가 연결되는 부위별로 마스킹하거나 잘라내야하는 케이스가 많아져 건물별로 리소스를 만들되, 지붕 색상이나 회벽의 색상 등을 조정해서 원본을 기반으로 복제해 새로운 건물을 양산하는 방향으로 결정했다. 더 좋은 방법이 떠오르면 다양한 건물을 양산하는 시기가 오지않을까 싶다."
+    }), "\n", _jsx(_components.h2, {
+      id: "마무리",
+      children: "마무리"
+    }), "\n", _jsx(_components.p, {
+      children: "혼자 게임을 만들기 시작한 이유는 게임을 만들어 보고 싶다는 막연한 마음이었다. 지금은 다른 사람에게 게임을 제공하고, 어떤 업데이트를 해야 더 오래 즐길 수 있을지 생각하게 된다."
+    }), "\n", _jsx(_components.p, {
+      children: "Pixi나 Godot 같은 좋은 도구도 있지만, 바닐라로 웹에서 멀티플레이 게임을 만들어 보고 싶었다. 많은 사용자가 프레임 드랍 없이 함께 플레이할 수 있는 게임을 목표로 여기까지 개발해 왔다."
+    }), "\n", _jsx(_components.p, {
+      children: "지금은 베타 오픈을 앞두고 테스트할 수 있도록 게임을 열어 두었다. 앞으로 얼마나 오래 개발하고 기능을 어디까지 넓혀 갈지는 아직 모르겠다. 그동안 적은 리소스로 다양한 효과를 내는 방법을 고민해 왔으니, 이제는 콘텐츠를 채우는 데 좀 더 집중해 볼 때라는 생각도 든다."
+    }), "\n", _jsx(_components.p, {
+      children: "나중에는 유튜브를 연동하거나 광고를 넣는 시도도 해보고 싶다. 현실의 시간과 날씨, 계절을 반영해 낮과 밤이 바뀌고, 눈과 비가 내리며, 가을에는 단풍이 드는 모습도 재미있을 것 같다."
+    }), "\n", _jsx(_components.p, {
+      children: "찾아오는 사람이 없더라도, 만드는 재미가 있는 한 계속 개발하고 싶다."
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지\",\"description\":\"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/\",\"image\":\"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2026-11-15T17:09:58.000Z\",\"dateModified\":\"2026-11-16T07:22:12.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"실험실\",\"item\":\"https://kkn1125.github.io/article/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지\",\"item\":\"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/solo-2d-game-development-retrospective/","title":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지","date":"2026-11-15 17:09:58 +0000","modified":"2026-11-16 07:22:12 +0000","author":"Kimson","description":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고.","categories":["side-project"],"tags":["2d-game","game-engine","multiplayer","agent","editor"],"image":"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"1fb5cdb5-d46c-874b-a59b-6176b727739d","type":"article","nextPostId":"0608e230-dc24-8ca9-abbc-7a9a8625b385","recommendation":"게임 속 캐릭터에 역할을 나눠 주듯, AI 에이전트에게도 각자 맡을 일을 정해 주면 어떤 일이 생길까요?","projectTitle":"2D RPG · World Studio","projectUrl":"https://kkn1125.github.io/portfolio-renew/portfolio/side/game-rpg","coverLabel":"WORLD STUDIO","coverCaption":"마을 전환 화면","coverType":"2D / RPG","homeSubtitle":"두 플레이어가 같은 마을에 있다면 서버는 무엇을 주고받을까?\n캐릭터의 움직임을 맞추는 일부터 맵 편집 도구를 만들기까지.","nextSource":"editor"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson | devkimson"}],["$","meta","1",{"name":"description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"2d-game, game-engine, multiplayer, agent, editor, side-project, 아티클, 기술문서, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"side-project"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2026-11-15 17:09:58 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2026-11-16 07:22:12 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"side-project"}],["$","meta","18",{"name":"article:tag","content":"2d-game, game-engine, multiplayer, agent, editor"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson | devkimson"}],["$","meta","23",{"property":"og:description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2026-11-15 17:09:58 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2026-11-16 07:22:12 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"side-project"}],["$","meta","36",{"property":"article:tag","content":"2d-game"}],["$","meta","37",{"property":"article:tag","content":"game-engine"}],["$","meta","38",{"property":"article:tag","content":"multiplayer"}],["$","meta","39",{"property":"article:tag","content":"agent"}],["$","meta","40",{"property":"article:tag","content":"editor"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],"$L2d","$L2e"],"error":null,"digest":"$undefined"}
-2f:I[80622,[],"IconMark"]
-2d:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-2e:["$","$L2f","47",{}]
+a:{"metadata":[["$","title","0",{"children":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson"}],["$","meta","1",{"name":"description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"2d-game, game-engine, multiplayer, agent, editor, side-project, 실험실, 기술문서, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"side-project"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2026-11-15 17:09:58 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2026-11-16 07:22:12 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"side-project"}],["$","meta","18",{"name":"article:tag","content":"2d-game, game-engine, multiplayer, agent, editor"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson | devkimson"}],["$","meta","23",{"property":"og:description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/article/solo-2d-game-development-retrospective/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2026-11-15 17:09:58 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2026-11-16 07:22:12 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"side-project"}],["$","meta","36",{"property":"article:tag","content":"2d-game"}],["$","meta","37",{"property":"article:tag","content":"game-engine"}],["$","meta","38",{"property":"article:tag","content":"multiplayer"}],["$","meta","39",{"property":"article:tag","content":"agent"}],["$","meta","40",{"property":"article:tag","content":"editor"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"혼자 만든 2D 게임, 엔진에서 콘텐츠 에디터까지 | devkimson | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"게임 엔진과 멀티플레이 구조 설계부터 확장 가능한 게임 요소, 에이전트를 활용한 리소스 적용과 콘텐츠 에디터 개발까지 이어진 1인 2D 게임 개발 회고."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/blog-assets/images/blog/article/solo-2d-game-development-retrospective/advanced/world/12-town-transition-40859b18d2.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],"$L1b","$L1c"],"error":null,"digest":"$undefined"}
+1d:I[80622,[],"IconMark"]
+1b:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1c:["$","$L1d","47",{}]
 f:"$a:metadata"

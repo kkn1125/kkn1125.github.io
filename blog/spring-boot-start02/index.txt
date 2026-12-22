@@ -7,45 +7,1638 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","spring-boot-start02",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","spring-boot-start02","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","spring-boot-start02","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"spring-boot-start02","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"spring-boot-start02"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","spring-boot-start02",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","spring-boot-start02","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","spring-boot-start02","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+19:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"spring-boot-start02","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:Tf8ae,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    br: "br",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    hr: "hr",
+    img: "img",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "lombok-설정",
+      children: "lombok 설정"
+    }), "\n", _jsxs(_components.p, {
+      children: ["spring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 ", _jsx("del", {
+        children: "자질구레한"
+      }), " 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "lombok-설치",
+      children: "lombok 설치"
+    }), "\n", _jsx(_components.p, {
+      children: "lombok은 의존성 추가로 끝나는게 아니고 lombok.jar를 설치해야 사용가능합니다. 처음에 의존성만 추가하고 자꾸 안된다고 헤메이다가 고마운 분들의 정보로 2시간 만에 해결할 수 있었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "/assets/images/post/springboot/lombok/lombok01.png",
+        alt: "롬복 설치"
+      })
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://projectlombok.org/download",
+          children: "lombok 다운로드"
+        }), "를 해줍니다."]
+      }), "\n", _jsx(_components.li, {
+        children: "jar파일이 받아지면 해당 디렉토리에 가서 bash 또는 cmd를 켭니다."
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "java -jar fileName.jar"
+        }), "라고 입력하면 jar파일이 실행됩니다."]
+      }), "\n", _jsx(_components.li, {
+        children: "자동으로 IDE를 찾아 냅니다."
+      }), "\n", _jsx(_components.li, {
+        children: "install/Update를 클릭하고, 설치완료되면 닫아줍니다."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Eclipse는 재시작해주시고, 만들던 VO로 돌아와 getter/setter 어노테이션을 등록해줍니다.", _jsx(_components.br, {}), "\n", "@Data로 한번에 등록가능합니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "이때 outline 탭을 확인해보면 lombok이 알아서 setter와 getter를 만들어 줍니다... 심지어 toString까지... 와우.."
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "배포할때 lombok이 유효한지는 계속 찾고 있습니다. 만일 방법이 따로 있다면 다음에 포스팅하겠습니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h1, {
+      id: "tiles-설정하기",
+      children: "Tiles 설정하기"
+    }), "\n", _jsx(_components.p, {
+      children: "tiles는 의존성 추가 먼저 해줍니다. 이때 tiles는 mdnrepository에서 찾으실 때 아래의 artifactId에 유의해주세요."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-xml",
+      children: _jsxs(_components.code, {
+        className: "language-xml code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "dependency"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "groupId"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "org.apache.tiles", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "groupId"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "artifactId"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "tiles-jsp", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "artifactId"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "version"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "3.0.8", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "version"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "dependency"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "/assets/images/post/springboot/tiles/tiles01.png",
+        alt: "tiles 폴더구조"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["tiles.xml을 위 이미지와 같이 경로에 생성합니다.", _jsx(_components.br, {}), "\n", "xml의 내부코드는 아래와 같습니다. tiles.xml의 기본 설정은 ", _jsx(_components.a, {
+        href: "https://tiles.apache.org/",
+        children: "tiles 홈페이지"
+      }), "에도 나와있습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-xml",
+      children: _jsxs(_components.code, {
+        className: "language-xml code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token prolog",
+            children: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doctype",
+            children: [_jsx(_components.span, {
+              className: "token punctuation",
+              children: "<!"
+            }), _jsx(_components.span, {
+              className: "token doctype-tag",
+              children: "DOCTYPE"
+            }), " ", _jsx(_components.span, {
+              className: "token name",
+              children: "tiles-definitions"
+            }), " ", _jsx(_components.span, {
+              className: "token name",
+              children: "PUBLIC"
+            }), "\n"]
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doctype",
+            children: ["       ", _jsx(_components.span, {
+              className: "token string",
+              children: "\"-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN\""
+            }), "\n"]
+          })
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token doctype",
+            children: ["       ", _jsx(_components.span, {
+              className: "token string",
+              children: "\"http://tiles.apache.org/dtds/tiles-config_3_0.dtd\""
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "tiles-definitions"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "definition"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "root.*", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "template"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "/WEB-INF/views/inc/layout.jsp", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "put-attribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "title", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "value"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "Tiles Test", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "put-attribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "header", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "value"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "/WEB-INF/views/inc/header.jsp", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "put-attribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "body", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "value"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "/WEB-INF/views/{1}.jsp", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "put-attribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "footer", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "value"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "/WEB-INF/views/inc/footer.jsp", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "definition"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "tiles-definitions"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "ServletConfig라는 java파일을 만들어 tiles.xml의 위치를 알려주면서 tiles에서 definition이 가리키는 경로로 매핑되게 하는 작업입니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "/assets/images/post/springboot/tiles/tiles02.png",
+        alt: "tiles 폴더구조"
+      })
+    }), "\n", _jsx(_components.pre, {
+      className: "language-java",
+      children: _jsxs(_components.code, {
+        className: "language-java code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@Configuration"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@EnableWebMvc"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@ComponentScan"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "basePackages ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"com.bootstart.startweb\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "ServletConfig"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "implements"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "WebMvcConfigurer"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@Bean"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// tiles.xml 위치 지정"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesConfigurer"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "tilesConfigurer"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "final"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesConfigurer"
+          }), " configurer ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesConfigurer"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\tconfigurer", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "setDefinitions"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"/WEB-INF/tiles.xml\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " configurer", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@Bean"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// tiles ViewResolver 설정"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesViewResolver"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "tilesViewResolver"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "final"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesViewResolver"
+          }), " resolver ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesViewResolver"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\tresolver", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "setViewClass"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token class-name",
+            children: "TilesView"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\tresolver", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "setOrder"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token number",
+            children: "1"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " resolver", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@Override"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "void"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "addResourceHandlers"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token class-name",
+            children: "ResourceHandlerRegistry"
+          }), " registry", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\tregistry", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "addResourceHandler"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"/resources/**\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 매핑 URI 설정"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "addResourceLocations"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"/resources/\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 정적 리소스 위치 설정"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["\t", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이제 마지막으로 layout.jsp와 나머지 페이지를 만듭시다. views폴더에 inc폴더를 만듭니다. inc폴더 네이밍은 자유이고, inc폴더 내에는 layout라는 템플릿이 될 jsp와 header, footer라는 공통으로 사용될 jsp가 추가됩니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-html",
+      children: _jsxs(_components.code, {
+        className: "language-html code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- layout.jsp 입니다. -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "<%@ page language=\"java\" contentType=\"text/html; charset=UTF-8\"\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "pageEncoding=\"UTF-8\"%> <%@ taglib uri=\"http://tiles.apache.org/tags-tiles\"\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "prefix=\"tiles\" %>\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- taglib은 꼭 입력해야 tiles태그를 사용할수있습니다. -->"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token doctype",
+            children: [_jsx(_components.span, {
+              className: "token punctuation",
+              children: "<!"
+            }), _jsx(_components.span, {
+              className: "token doctype-tag",
+              children: "DOCTYPE"
+            }), " ", _jsx(_components.span, {
+              className: "token name",
+              children: "html"
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "html"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "head"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "meta"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "charset"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "UTF-8", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "title"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), _jsx(_components.span, {
+                className: "token namespace",
+                children: "tiles:"
+              }), "insertAttribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "title", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "title"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "head"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "body"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- header -->"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), _jsx(_components.span, {
+                className: "token namespace",
+                children: "tiles:"
+              }), "insertAttribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "header", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- header -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- body -->"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), _jsx(_components.span, {
+                className: "token namespace",
+                children: "tiles:"
+              }), "insertAttribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "body", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- body -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- footer -->"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), _jsx(_components.span, {
+                className: "token namespace",
+                children: "tiles:"
+              }), "insertAttribute"]
+            }), " ", _jsx(_components.span, {
+              className: "token attr-name",
+              children: "name"
+            }), _jsxs(_components.span, {
+              className: "token attr-value",
+              children: [_jsx(_components.span, {
+                className: "token punctuation attr-equals",
+                children: "="
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              }), "footer", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "\""
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "/>"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- footer -->"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "body"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "html"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.pre, {
+      className: "language-html",
+      children: _jsxs(_components.code, {
+        className: "language-html code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- header.jsp 입니다 -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "<%@ page language=\"java\" contentType=\"text/html; charset=UTF-8\"\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "pageEncoding=\"UTF-8\"%>\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "header"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "h1"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "Hellow", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "h1"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "header"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- 이어서 footer.jsp 입니다. -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "<%@ page language=\"java\" contentType=\"text/html; charset=UTF-8\"\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "pageEncoding=\"UTF-8\"%>\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "footer"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "h3"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "footer", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "h3"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "footer"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.pre, {
+      className: "language-html",
+      children: _jsxs(_components.code, {
+        className: "language-html code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "<!-- home.jsp 입니다 -->"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "<%@ page language=\"java\" contentType=\"text/html; charset=UTF-8\"\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "pageEncoding=\"UTF-8\"%>\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "div"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "<"
+              }), "h2"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "test", _jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "h2"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsxs(_components.span, {
+            className: "token tag",
+            children: [_jsxs(_components.span, {
+              className: "token tag",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "</"
+              }), "div"]
+            }), _jsx(_components.span, {
+              className: "token punctuation",
+              children: ">"
+            })]
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "tiles의 방식은 간단합니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "tiles.xml에 지정한 name의 이름은 value에 지정된 경로의 파일을 참조한다."
+      }), "\n", _jsx(_components.li, {
+        children: "layout.jsp에서 xml에 참조된 name이 일치하는 insert부분에 참조된 파일이 들어간다."
+      }), "\n", _jsxs(_components.li, {
+        children: ["name이 body인 부분은 xml에서 ", _jsx(_components.code, {
+          children: "{1}.jsp"
+        }), "로 처리했기때문에 유동적으로 바뀌어서 들어간다."]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["즉, tiles.xml에서 a라는 이름이 A.jsp를 참조하면, layout에 a라는 이름으로 insert하여 A.jsp가 그 부분에 위치되어 렌더링되고, ", _jsx(_components.code, {
+        children: "definition name=\"root.*\""
+      }), "의 ", _jsx(_components.code, {
+        children: "*"
+      }), "표시가 body의 value에 ", _jsx(_components.code, {
+        children: "/WEB-INF/views/{1}.jsp"
+      }), "의 ", _jsx(_components.code, {
+        children: "{1}"
+      }), "과 상호작용하여 ", _jsx(_components.code, {
+        children: "*"
+      }), "이 home이면 ", _jsx(_components.code, {
+        children: "home.jsp"
+      }), ", board면 ", _jsx(_components.code, {
+        children: "board.jsp"
+      }), "를 꺼내오게 됩니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "tiles는 3.0.8버전까지 있고, 2016년부터 retired된 상황입니다. 하지만 꾸준히 많은 사용자가 쓰고 있고, thymeleaf나 sitemesh로 대체할 수 있을까 고민해서 thymeleaf를 사용해보았지만 아직 tiles가 기능이 강력하고, 익숙하다보니 thymeleaf로 대체하여 쭉 사용하기가 애매한부분이 있습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "여기까지 tiles설정의 기본 부분이었습니다."
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "lombok 설정참고 사이트"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://lee1535.tistory.com/27",
+        children: "효기미나님의 블로그"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://binit.tistory.com/21",
+        children: "코드힐러님의 블로그"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://ojava.tistory.com/131",
+        children: "ojava님의 블로그"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=sharplee7&logNo=221674229726",
+        children: "중년개발자님의 블로그"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://planbsw.tistory.com/109",
+        children: "VSCode에서 롬복 사용하기 - glshlee님의 블로그"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"[SPRINGBOOT] SPRING BOOT 시작하기 02\",\"description\":\"lombok 설정\\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 \\u003cdel>자질구레한\\u003c/del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/blog/spring-boot-start02/\",\"image\":\"https://kkn1125.github.io/assets/images/post/covers/TIL-spring.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2021-08-12T13:50:20.000Z\",\"dateModified\":\"2023-09-05T12:36:27.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"전체 글\",\"item\":\"https://kkn1125.github.io/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"[SPRINGBOOT] SPRING BOOT 시작하기 02\",\"item\":\"https://kkn1125.github.io/blog/spring-boot-start02/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/spring-boot-start02/","title":"[SPRINGBOOT] SPRING BOOT 시작하기 02","date":"2021-08-12 13:50:20 +0000","modified":"2023-09-05 12:36:27 +0000","author":"Kimson","description":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다.","categories":["spring boot"],"tags":["spring","lombok","thymeleaf","til"],"image":"/assets/images/post/covers/TIL-spring.png","rating":5,"profile":false,"featured":false,"published":true,"id":"4b96778f-1bb0-8e26-a2b4-de446e875870","type":"blog","nextPostId":"8853c829-0099-84c1-af17-e9c362e6cf73","nextSource":"tag","sharedTag":"thymeleaf"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"spring, lombok, thymeleaf, til, spring boot, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"spring boot"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2021-08-12 13:50:20 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"spring boot"}],["$","meta","18",{"name":"article:tag","content":"spring, lombok, thymeleaf, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/spring-boot-start02/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson"}],["$","meta","23",{"property":"og:description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/spring-boot-start02/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-spring.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2021-08-12 13:50:20 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"spring boot"}],["$","meta","36",{"property":"article:tag","content":"spring"}],["$","meta","37",{"property":"article:tag","content":"lombok"}],["$","meta","38",{"property":"article:tag","content":"thymeleaf"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-spring.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}],"$L2d"],"error":null,"digest":"$undefined"}
-2e:I[80622,[],"IconMark"]
-2d:["$","$L2e","47",{}]
+a:{"metadata":[["$","title","0",{"children":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson"}],["$","meta","1",{"name":"description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"spring, lombok, thymeleaf, til, spring boot, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"spring boot"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2021-08-12 13:50:20 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"spring boot"}],["$","meta","18",{"name":"article:tag","content":"spring, lombok, thymeleaf, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/spring-boot-start02/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson"}],["$","meta","23",{"property":"og:description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/spring-boot-start02/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-spring.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2021-08-12 13:50:20 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"spring boot"}],["$","meta","36",{"property":"article:tag","content":"spring"}],["$","meta","37",{"property":"article:tag","content":"lombok"}],["$","meta","38",{"property":"article:tag","content":"thymeleaf"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[SPRINGBOOT] SPRING BOOT 시작하기 02 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"lombok 설정\nspring boot 시작하기 01에서 설치, 구동이 주제였다면 setter와 getter등의 <del>자질구레한</del> 것들을 간소화해주는 lombok을 설정하는 방법을 소개합니다.\n그 다음 tiles를 사용하는 방법을 이번 시간에 알아보겠습니다."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-spring.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}],"$L1b"],"error":null,"digest":"$undefined"}
+1c:I[80622,[],"IconMark"]
+1b:["$","$L1c","47",{}]
 f:"$a:metadata"

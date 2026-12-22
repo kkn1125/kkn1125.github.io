@@ -7,44 +7,4181 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","javascript-object",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","javascript-object","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","javascript-object","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"javascript-object","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"javascript-object"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","javascript-object",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","javascript-object","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","javascript-object","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+19:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"javascript-object","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:T26fbf,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    br: "br",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    h4: "h4",
+    hr: "hr",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "object-객체",
+      children: "Object (객체)"
+    }), "\n", _jsx(_components.p, {
+      children: "자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: "객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)"
+    }), "\n", _jsx(_components.p, {
+      children: "오늘 배운 객체에 대해 정리하고자 합니다."
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "자바스크립트의 기본 타입(data type)은 객체(Object)이다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "객체-기본",
+      children: "객체 기본"
+    }), "\n", _jsxs(_components.p, {
+      children: ["객체는 name과 value로 구성된 property(속성)의 비정렬 집합입니다.", _jsx(_components.br, {}), "\n", "프로퍼티 값에 문자, 숫자, 함수가 올 수 있습니다.", _jsx(_components.br, {}), "\n", "이때 함수인 프로퍼티는 method라고 합니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " person ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"kimson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " human ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"kimson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "friend"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"tomson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "age"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "29"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "weight"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"secret\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["person", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// kimson"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["human", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// kimson"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "person은 일반적 선언된 변수의 하나이고, 객체인 human은 많은 프로퍼티를 가진 변수의 하나입니다. 수, 문자, 불리언, indefined 타입 외 모든 것이 객체"
+    }), "\n", _jsx(_components.h2, {
+      id: "객체-사용",
+      children: "객체 사용"
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " obj ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"til\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "age"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "5"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token function-variable function",
+            children: "intro"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"제 이름은\""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"이고, 나이는 \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "age"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"살 입니다.\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// til"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"name\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// til 대괄호에서 속성 이름을 변수로 지정해서 사용할 수도 있다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " propName ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"name\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 어딘가에 쓰일 수 있을 것 같다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "propName", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// til"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "intro"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 제 이름은 til이고, 나이는 5살 입니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"intro\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 제 이름은 til이고, 나이는 5살 입니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " propInt ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"intro\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 어딘가에 쓰일 수 있을 것 같다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "propInt", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 제 이름은 til이고, 나이는 5살 입니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* 함수명만 적고 괄호 붙이지 않으면 함수호출이 아닌 함수 정의를 뱉어낸다. */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "intro"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// function(){ return \"제 이름은\"+this.name + \"이고, 나이는 \" + this.age + \"살 입니다.\"; }"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "객체-생성",
+      children: "객체 생성"
+    }), "\n", _jsx(_components.h3, {
+      id: "객체-생성-방법",
+      children: "객체 생성 방법"
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "리터럴 표기"
+      }), "\n", _jsx(_components.li, {
+        children: "생성자 함수"
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "Object.creat()"
+        }), " 메소드"]
+      }), "\n"]
+    }), "\n", _jsx(_components.h4, {
+      id: "리터럴-표기",
+      children: "리터럴 표기"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "가장 쉬운 방법 (Literal Notation)"
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " obj ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "prop1"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " value1", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "prop2"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " value2\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token spread operator",
+            children: "..."
+          }), "prop", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* example */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " pen ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"woodPen\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "type"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"wood\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "length"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "10"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token dom variable",
+            children: "document"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "write"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token template-string",
+            children: [_jsx(_components.span, {
+              className: "token template-punctuation string",
+              children: "`"
+            }), _jsx(_components.span, {
+              className: "token string",
+              children: "name is "
+            }), _jsxs(_components.span, {
+              className: "token interpolation",
+              children: [_jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "${"
+              }), "pen", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "."
+              }), _jsx(_components.span, {
+                className: "token property-access",
+                children: "name"
+              }), _jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "}"
+              })]
+            }), _jsx(_components.span, {
+              className: "token string",
+              children: ", type is "
+            }), _jsxs(_components.span, {
+              className: "token interpolation",
+              children: [_jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "${"
+              }), "pen", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "."
+              }), _jsx(_components.span, {
+                className: "token property-access",
+                children: "type"
+              }), _jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "}"
+              })]
+            }), _jsx(_components.span, {
+              className: "token string",
+              children: ", length is "
+            }), _jsxs(_components.span, {
+              className: "token interpolation",
+              children: [_jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "${"
+              }), "pen", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "."
+              }), _jsx(_components.span, {
+                className: "token property-access",
+                children: "length"
+              }), _jsx(_components.span, {
+                className: "token interpolation-punctuation punctuation",
+                children: "}"
+              })]
+            }), _jsx(_components.span, {
+              className: "token template-punctuation string",
+              children: "`"
+            })]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// name is woodPen, type is wood, length is 10"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "생성자-함수",
+      children: "생성자 함수"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "new 연산자를 사용해서 객체 생성, 초기화 가능 (Constructor Function)"
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " date ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Date"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// new로 Date타입 객체 생성"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token dom variable",
+            children: "document"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "write"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "date", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "getFullYear"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 2021"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "객체 생성자 함수를 작성해서 사용할 수 있습니다. 자세한 내용은 프로토타입 공부 후 링크를 걸도록 하겠습니다."
+    }), "\n", _jsxs(_components.h4, {
+      id: "objectcreate-메소드",
+      children: [_jsx(_components.code, {
+        children: "Object.create()"
+      }), " 메소드"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsx(_components.code, {
+        className: "language-javascript code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "create"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "propType", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), " ", _jsx(_components.span, {
+            className: "token spread operator",
+            children: "..."
+          }), "prop ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Object.create()의 첫번째 인수로 프로토타입으로 사용할 객체를 전달하고, 두번째는 새 객체의 프로퍼티 정보를 전달합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " obj ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "create"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword null nil",
+            children: "null"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// null 프로토타입 사용"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "x"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// x 좌표 프로퍼티"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "value"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "100"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "enumerable"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "y"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// y 좌표 프로퍼티"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "value"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "250"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "enumerable"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "x"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// { value: 100, enumerable: true }"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "y"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// { value: 250, enumerable: true }"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "getPrototypeOf"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "obj", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// null"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 객체 프로토 타입 반환"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "프로토-타입",
+      children: "프로토 타입"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "javascript는 객체를 상속하기 위해 프로토타입이라는 방식을 사용합니다."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["java에서 사용하던 implements, extends의 js버전인것 같습니다.", _jsx(_components.br, {}), "\n", "원형이 되면서 자동으로 새로운 객체에 상속이 되는 것으로 이해했습니다."]
+    }), "\n", _jsx(_components.h3, {
+      id: "상속inheritance",
+      children: "상속(inheritance)"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "새로운 클래스에서 기존 클래스의 모든 프로퍼티와 메소드를 사용할 수 있는 것을 의미합니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "즉, javascript에서는 모든 객체가 프로토타입이라는 객체를 가지고 있으며, 그 프로토타입으로부터 property와 method를 상속 받습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Person"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["name", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " age", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " hair"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "age"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " age", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "hair"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " hair", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " kimson ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Person"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"kimson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "29"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"long\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// kimson객체가 Person이라는 프로토타입을 가짐"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["kimson", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// kimson"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// name이라는 프로퍼티를 공통으로 사용가능"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "자바로 예를 들면 공통적으로 바로 사용가능하다는게 느껴집니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-java",
+      children: _jsxs(_components.code, {
+        className: "language-java code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "package"
+          }), " ", _jsxs(_components.span, {
+            className: "token namespace",
+            children: ["com", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "."
+            }), "example", _jsx(_components.span, {
+              className: "token punctuation",
+              children: "."
+            }), "web"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "import"
+          }), " ", _jsxs(_components.span, {
+            className: "token import",
+            children: [_jsxs(_components.span, {
+              className: "token namespace",
+              children: ["org", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "."
+              }), "junit", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "."
+              })]
+            }), _jsx(_components.span, {
+              className: "token class-name",
+              children: "Test"
+            })]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), " test2Class ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "extends"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Person"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 상속"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token annotation punctuation",
+            children: "@Test"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "void"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "testing"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "System"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "out", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "println"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token function",
+            children: "info"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// name is kimson, age is 15, hair is long"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// info()라는 메소드 new나 static지정 없이 사용가능"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "class"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Person"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "protected"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), " name ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"kimson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "protected"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "int"
+          }), " age ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "15"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "protected"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), " hair ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"long\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Person"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Person"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "int"
+          }), " age", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), " hair", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "super"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "name ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "age ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " age", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "hair ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " hair", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "public"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "String"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "info"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"name is \""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "name", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\", age is \""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "age", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\", hair is \""
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), "hair", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [" ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// getter, setter..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "프로토타입-체인",
+      children: "프로토타입 체인"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["javascript에서는 객체 이니셜라이저를 사용해서 생성된 같은 타입 객체들은 모두 같은 프로토타입을 가집니다.", _jsx(_components.br, {}), "\n", "new연산자를 통해 생성된 객체는 생성자 프로토타입을 자신의 프로토타입으로 상속받습니다."]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Dog"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["name", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " age"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "age"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " age", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " myDog ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Dog"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// myDog 객체의 프로토타입은 Dog.prototype"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "getPrototypeOf"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "myDog", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// constructor, prototype: Object"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 기본적으로 Object는 프로토타입으로 상속받고"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// constructor>prototype은 Dog객체가 된다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "프로토타입-생성",
+      children: "프로토타입 생성"
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: "/**\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " * 보통 객체 생성자 함수 작성 시 관례상 이름 첫문자를\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " * 대문자로 작성한다고 합니다.\n"
+          })
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " */"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* Pen Prototype */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Pen"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["color", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " meterial", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " brand"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " color", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// color property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "meterial"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " meterial", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// merterial property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "brand"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " brand", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// brand property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " myPen ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"white\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"wood\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"monami\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token dom variable",
+            children: "document"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "write"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"펜 색상은 \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"이고, 재질은 \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "meterial"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"이며, \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "brand"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"의 제품입니다.\""
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 펜 색상은 white이고, 재질은 wood이며, monami의 제품입니다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "프로퍼티-메소드-추가",
+      children: "프로퍼티, 메소드 추가"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "프로퍼티, 메소드는 간단하게 생성할 수 있습니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Pen"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["color", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " meterial", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " brand"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " color", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// color property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "meterial"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " meterial", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// merterial property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "brand"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " brand", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// brand property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " myPen ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"red\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"carbon\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"monami\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "10000"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "info"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 여기서 this는 Pen 프로토타입에 상속된 myPen객체을 가리킨다. [Object object]"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"My \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "constructor"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\" is \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\" and costs \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\" won. It is made of \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "meterial"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token string",
+            children: "\" and the brand is \""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "+"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "brand"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// this.constructor은 myPen객체의 프로토타입(Pen)을 가리킨다. function Pen(color, mreterial, ...) { ... }"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "info"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// My Pen is red and costs 10000 won. It is made of carbon and the brand is monami"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "위 예제에서 price 프로퍼티 와 info() 메소드는 myPen 인스턴스에만 추가되며, Pen객체나 이후 생성되는 Pen객체에도 추가되지 않습니다."
+    }), "\n", _jsx(_components.h4, {
+      id: "prototype-프로퍼티-메소드-추가",
+      children: "Prototype 프로퍼티, 메소드 추가"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "이번에는 인스턴스가 아닌 Prototype의 프로퍼티, 메소드를 추가하는 것입니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Pen"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["color", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " meterial", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " brand"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " color", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// color property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "meterial"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " meterial", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// merterial property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "brand"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " brand", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// brand property"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " myPen ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"gray\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"plastic\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"kimson\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// undefined"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "prototype"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "5000"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["myPen", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 5000"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token maybe-class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// undefined"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token class-name",
+            children: "Pen"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "prototype"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "price"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 5000"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["여기서 prototype에 price를 추가했더니 생성되는 인스턴스에서 곧바로 price를 출력할 수 있습니다.", _jsx(_components.br, {}), "\n", "하지만 Pen에서 price를 꺼내려하니 되지 않고, prototype.price를 해야 불러올 수 있습니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "즉, 객체는 프로토타입을 상속받게 되는데 상속받은 프로퍼티는 위의 자바 예제를 든 부분과 같이 직접 부모의 프로퍼티를 사용할 수 있었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "새로 추가되는 프로토타입의 프로퍼티 또한 자식객체가 바로 사용가능 하고, 부모객체는 프로토타입에 price가 지정되었기 때문에 Pen.prototype.price로 가져오기가 가능합니다."
+    }), "\n", _jsx(_components.h4, {
+      id: "프로퍼티-삭제",
+      children: "프로퍼티 삭제"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "객체 프로퍼티 삭제는 간단합니다. 먼저 객체 프로퍼티 참조 방법을 다시 보겠습니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token maybe-class-name",
+            children: "Obj"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "propName"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token maybe-class-name",
+            children: "Obj"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"propName\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// or Obj[var] var라는 변수에 문자를 담아 사용 가능합니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* 삭제 */"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "delete"
+          }), " ", _jsx(_components.span, {
+            className: "token maybe-class-name",
+            children: "Obj"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "propName"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// delete Obj[\"propName\"] 동일"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Cat"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["color", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " name"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " color", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " meow ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Cat"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"white\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"mimi\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["meow", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// white"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "delete"
+          }), " meow", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// color prop 삭제"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["meow", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// undefined"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.h3, {
+      id: "객체-프로퍼티-열거",
+      children: "객체 프로퍼티 열거"
+    }), "\n", _jsx(_components.h4, {
+      id: "프로퍼티-추가",
+      children: "프로퍼티 추가"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["javascript에서 for in 문을 사용하여 프로퍼티 순회가 가능합니다.", _jsx(_components.br, {}), "\n", "이때 열거 가능인지 아닌지에 따라 순회 결과가 달라집니다."]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "for in 문 외에 객체 프로퍼티 순회 방법"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "Object.keys()"
+        }), " 열거 가능 프로퍼티 조회"]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "Object.getOwnPropertyNames()"
+        }), " 고유 프로퍼티 전체 조회"]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Cat"
+            })
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["color", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " name"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " color", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " newCat ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Cat"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"gray\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"coco\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "defineProperty"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"color\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// enumerable 외 지정된 속성이 있습니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// configurable, value, writable, get, set ..."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "enumerable"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "false"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 열거 거부"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "defineProperty"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"age\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), " ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "value"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "2"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* enum false 설정된 프로퍼티 외 전부 출력 */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "key"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// name"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* 모든 프로퍼티 출력 */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "getOwnPropertyNames"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// color,name"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* define된 color값 호출 (enum은 내용 안나옴) */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// gray"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "color"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "enumerable"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "//"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "/* define된 age값 호출 */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["newCat", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "age"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 2"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// value속성의 값만 newCat의 프로퍼티로 하여 호출가능"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 나머지 enum, conf, 등의 속성 값 조회는 다음에 다루겠습니다."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "문득 드는 생각으로 설정페이지를 만들때 enumerable을 사용하면 편리하겠다는 생각이 들었습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " ", _jsx(_components.span, {
+            className: "token function-variable function",
+            children: _jsx(_components.span, {
+              className: "token maybe-class-name",
+              children: "Board"
+            })
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["title", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " contents", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " author"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "title"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " title", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "contents"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " contents", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "author"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " author", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "hidden"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "false"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "option"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsxs(_components.span, {
+            className: "token parameter",
+            children: ["target", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " name", _jsx(_components.span, {
+              className: "token punctuation",
+              children: ","
+            }), " hidden"]
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "target", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token known-class-name class-name",
+            children: "Object"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "defineProperty"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"author\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), "name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "!"
+          }), "hidden ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "hidden"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "redefine"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token parameter",
+            children: "option"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "option"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "option", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "target"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " option", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " option", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "value"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "let"
+          }), " nb ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "new"
+          }), " ", _jsx(_components.span, {
+            className: "token class-name",
+            children: "Board"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"테스트\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"컨텐트\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"kkn1125\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token console class-name",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "log"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "title"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token console class-name",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "log"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "contents"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token console class-name",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "log"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token property-access",
+            children: "author"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "redefine"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "target"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"author\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"enumerable\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token literal-property property",
+            children: "value"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token boolean",
+            children: "true"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ","
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 값이 반대로 설정되므로 false 값입니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// 설정 페이지에서 on/off 기능 구현"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token console class-name",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "log"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "hasOwnProperty"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"author\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// true"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token console class-name",
+            children: "console"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "log"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "nb", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "propertyIsEnumerable"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"author\""
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "// false"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "spring이나 동적 웹에 활용한다면 회원설정메뉴 페이지를 만들고, 쿠키설정이나 ajax활용 등으로 view단에서 회원별로 쉬운 게시판 커스터마이징이 구현될 것으로 보입니다."
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsx(_components.p, {
+      children: "객체의 특징을 알아보았습니다. 사용해보고 응용해보면 무궁무진한 기능을 구현할 수 있을 것이라 생각됩니다. 이러한 내용을 토대로 기존에 만들어두었던 달력을 업데이트하는데 사용 가능할 것 같습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "아래에 Object(객체)의 중요 함수를 나열해두었습니다. 참고바랍니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty",
+        title: "defineProperty 상세",
+        children: "defineProperty - MDN mozilla 설명 참조"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"[JAVASCRIPT] 객체와 프로토타입\",\"description\":\"Object (객체)\\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\\n오늘 배운 객체에 대해 정리하고자 합니다.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/blog/javascript-object/\",\"image\":\"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2021-08-03T20:32:27.000Z\",\"dateModified\":\"2023-09-05T12:36:27.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"전체 글\",\"item\":\"https://kkn1125.github.io/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"[JAVASCRIPT] 객체와 프로토타입\",\"item\":\"https://kkn1125.github.io/blog/javascript-object/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/javascript-object/","title":"[JAVASCRIPT] 객체와 프로토타입","date":"2021-08-03 20:32:27 +0000","modified":"2023-09-05 12:36:27 +0000","author":"Kimson","description":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다.","categories":["javascript"],"tags":["object","property","prototype","til"],"image":"/assets/images/post/covers/TIL-javascript.png","rating":5,"profile":false,"featured":false,"published":true,"id":"9cddf52b-a2f9-802c-a143-18103a5a8e0b","type":"blog"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-2d:I[80622,[],"IconMark"]
-a:{"metadata":[["$","title","0",{"children":"[JAVASCRIPT] 객체와 프로토타입 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"object, property, prototype, til, javascript, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"javascript"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2021-08-03 20:32:27 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"javascript"}],["$","meta","18",{"name":"article:tag","content":"object, property, prototype, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/javascript-object/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[JAVASCRIPT] 객체와 프로토타입 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/javascript-object/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[JAVASCRIPT] 객체와 프로토타입"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2021-08-03 20:32:27 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"javascript"}],["$","meta","36",{"property":"article:tag","content":"object"}],["$","meta","37",{"property":"article:tag","content":"property"}],["$","meta","38",{"property":"article:tag","content":"prototype"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[JAVASCRIPT] 객체와 프로토타입 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}],["$","$L2d","47",{}]],"error":null,"digest":"$undefined"}
+1b:I[80622,[],"IconMark"]
+a:{"metadata":[["$","title","0",{"children":"[JAVASCRIPT] 객체와 프로토타입 | devkimson"}],["$","meta","1",{"name":"description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"object, property, prototype, til, javascript, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"javascript"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2021-08-03 20:32:27 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"javascript"}],["$","meta","18",{"name":"article:tag","content":"object, property, prototype, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/javascript-object/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[JAVASCRIPT] 객체와 프로토타입 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/javascript-object/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[JAVASCRIPT] 객체와 프로토타입"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2021-08-03 20:32:27 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 12:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"javascript"}],["$","meta","36",{"property":"article:tag","content":"object"}],["$","meta","37",{"property":"article:tag","content":"property"}],["$","meta","38",{"property":"article:tag","content":"prototype"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[JAVASCRIPT] 객체와 프로토타입 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"Object (객체)\n자바스크립트가 객체기반의 스크립트 언어인 만큼 중요하다 생각이 됩니다.\n객체만 잘 써도 간단한 기능을 하는 라이브러리를 곧바로 만들 수 있을 것이라 생각이 듭니다. (정말 간단히...)\n오늘 배운 객체에 대해 정리하고자 합니다."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}],["$","$L1b","47",{}]],"error":null,"digest":"$undefined"}
 f:"$a:metadata"

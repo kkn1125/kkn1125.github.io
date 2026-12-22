@@ -7,46 +7,362 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","git-edit-commit",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","git-edit-commit","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","git-edit-commit","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"git-edit-commit","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"git-edit-commit"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","git-edit-commit",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","git-edit-commit","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","git-edit-commit","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+19:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"git-edit-commit","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:T43f9,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    img: "img",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "commit-수정",
+      children: "Commit 수정"
+    }), "\n", _jsx(_components.p, {
+      children: "매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "아직 푸시 하지 않은 커밋 메세지 수정"
+      }), "\n", _jsx(_components.li, {
+        children: "방금 푸시 한 커밋 메세지 수정"
+      }), "\n", _jsx(_components.li, {
+        children: "예전에 푸시했던 커밋 메세지 수정"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "위 순번에 따라 커멘드를 입력하고 수정하는 절차가 좀 늘어나거나 명령을 바꿔서 써줘야하는 번거로움이 있다고 생각이 듭니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "푸시-전-커밋-메세지-수정",
+      children: "푸시 전 커밋 메세지 수정"
+    }), "\n", _jsx(_components.p, {
+      children: "먼저, 푸시 하기 전의 커밋메세지는 쉽게 변경할 수 있습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "add"
+          }), " ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-A"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# 또는 개별로 지정해서"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " commit ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-m"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"omission: 누락분 추가\""
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "만일 위 커멘드처럼 커밋 한 후 뭔가 잘못 적은 것 같거나 자세한 설명을 빠뜨렸을 때는 아래와 같이 수정을 진행합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " commit ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--amend"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이전 커밋에 대한 메세지를 수정 할 수 있게 vim이 실행되면서 에디터가 켜지게 됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/6c4e387b-7689-4297-8cfb-20793810a6ce",
+        alt: "변경 전 텍스트 에디터 모습"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/012f037e-aacb-4ab1-a1f1-85427b366e20",
+        alt: "변경 후 텍스트 에디터 모습"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "**\"i\"**키를 눌러 편집모드로 들어가서 고치고 싶은 부분으로 방향키를 이용해 이동 시키고 원하는 메세지로 변경합니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["그리고 저장할 때는 ", _jsx(_components.code, {
+        children: "esc"
+      }), " 키 -> ", _jsx(_components.code, {
+        children: ":wq"
+      }), " 라고 입력하면 에디터 제일 하단에 적혀있는 모습을 볼 수 있습니다. 그 다음 엔터 키를 누르면 저장되어 빠져나오게 됩니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["갑자기 수정 중에 저장하지 않고 다시 나오고 싶다 하시면 ", _jsx(_components.code, {
+        children: "esc"
+      }), " 키 -> ", _jsx(_components.code, {
+        children: ":q!"
+      }), " 라고 입력하면 저장하지 않은 채 빠져나올 수 있습니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "수정이 끝났다면 푸시를 진행해주면 됩니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "푸시-후-커밋-메세지-수정",
+      children: "푸시 후 커밋 메세지 수정"
+    }), "\n", _jsx(_components.p, {
+      children: "하지만 원하는데로 메세지를 수정하고 푸시를 해도 일하는 사람은 본인 혼자만이 아니기 때문에 누군가 커밋 메세지를 수정하라고 한다면 푸시 후에 수정을 해야겠지요."
+    }), "\n", _jsx(_components.p, {
+      children: "푸시 후 커밋 메세지 수정은 푸시 전과 작업이 동일하지만 커멘드가 조금 다릅니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " rebase HEAD~1 ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-i"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/76285da0-f933-45c0-9284-f05280e29b8c",
+        alt: "변경 전 텍스트 에디터 모습"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["에디터가 켜지면 커밋 메세지 앞의 **\"pick\"**을 **\"reword\"**로 변경해서 ", _jsx(_components.code, {
+        children: ":wq"
+      }), "을 입력해줍니다. 그러면 다시 에디터가 편집모드로 들어가면서 메세지를 수정할 수 있게 변경됩니다. reword만 적으시고 나머지는 수정해도 반영되지 않습니다. 다음 모드로 넘어가야지 수정 가능한 점 주의바랍니다."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/535d9fb1-ab24-43d1-8750-24a0b052ff09",
+        alt: "reword 입력 모습"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "reword를 입력하고 나면 아래와 같이 수정 가능한 에디터로 모드 변경됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/012f037e-aacb-4ab1-a1f1-85427b366e20",
+        alt: "변경 후 텍스트 에디터 모습"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["수정이 완료되고 ", _jsx(_components.code, {
+        children: ":wq"
+      }), "로 저장하고 나오면 아래와 같은 문구가 출력될 겁니다."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/eeafb733-e62d-446a-8732-88ca94cf59b1",
+        alt: "수정 완료 후 출력 문구"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "여기서 푸시를 진행해주어야 완료입니다. 하지만 그냥 푸시하게 되면 rejected 에러가 발생합니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/b88f1b2a-2818-4cb8-bdfd-e0a96e1f7c77",
+        alt: "충돌 메세지"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이유는 HEAD를 rebase했기 때문에 깃 저장소와 이력이 달라서 발생하는 충돌이라 생각합니다. 정확한 사유는 아니고 추측하는 것입니다. 아시는 분이 있다면 피드백 부탁드리겠습니다 😊"
+    }), "\n", _jsx(_components.p, {
+      children: "그렇다면 깃 저장소 이력을 fetch하고 merge합니다. 혹은 강제로 push 할 수 있으니 아래 커멘드를 참고해주세요."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " push ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--force"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "과거-푸시했던-커밋-메세지-수정",
+      children: "과거 푸시했던 커밋 메세지 수정"
+    }), "\n", _jsx(_components.p, {
+      children: "이런 일은 잘 없겠지만 이전 커밋 메세지를 변경해야할 일이 생긴다면 위 방식에서 숫자 부분만 수정해서 변경할 수도 있습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-diff-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line deleted",
+          children: ["- ", _jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " rebase HEAD~1 ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-i"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# HEAD의 바로 이전 커밋"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["                       ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# (즉, 방금 푸시했던 따끈따끈한 커밋)"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line inserted",
+          children: ["+ ", _jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " rebase HEAD~8 ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-i"
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# HEAD의 8번째 커밋"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "숫자로 가져오기에 너무 과거의 커밋이라면 커밋 id로 가져올 수도 있습니다. 로그를 확인해서 커밋id의 앞의 7자리 또는 전체 id를 가져와 rebase합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " log\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " rebase ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-i"
+          }), " 53d9c4e\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/2fa67a18-0000-44a3-8d2a-05ec3bfef2bf",
+        alt: "rebase 진입 시 해당 커밋부터 현재 커밋까지"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "그러면 아래와 같이 해당 커밋 id부터 현재까지 내역이 쭉 나오는데요. 여기서 수정을 원하는 부분의 **\"pick\"**을 **\"reword\"**로 고쳐 편집모드로 들어갑니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/dcf13573-e58f-44be-9026-b54ae884f18d",
+        alt: "reword하고자 하는 커밋 태그 수정"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "만약 파일 자체를 수정하고 싶다하시면 **\"edit\"**으로 수정해서 해당 커밋 파일 트리가 현재 작업 디렉토리에서 변환되어 불러온다면 그때 수정하고 작업 후에 마무리 푸시 해주시면 됩니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["과정은 위에서 했던 ", _jsx(_components.code, {
+        children: "rebase"
+      }), "로 커밋 메세지 수정하던 것과 동일합니다."]
+    }), "\n", _jsx(_components.h2, {
+      id: "참고-사항",
+      children: "참고 사항"
+    }), "\n", _jsx(_components.p, {
+      children: "rebase로 과거 커밋을 불러와 수정하고자 할 때 나타났던 출력 리스트는 위에서 아래로 과거-현재 순입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "rebase 하다가 간혹 수정하지 않고 그냥 넘어가고 싶을 때 발생하는 이슈인데요, reabase로 접근 하지 않았을 때는 문제가 없지만 rebase로 한 번 들어갔다가 아무것도 수정하지않고 나왔다면 아래와 같이 안내 문구가 출력됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://github.com/kkn1125/new-solitaire/assets/113876485/e5ca4cdc-0507-436f-a4a2-d006047ee2c1",
+        alt: "rebase 취소 시"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이때는 아래와 같이 입력해서 완전히 rebase를 건너뛰어주셔야 합니다. 잊은 채로 작업하다가는 굉장히 번거로운 일이 발생할 수도 있습니다..."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "git"
+          }), " rebase ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--skip"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "마무리",
+      children: "마무리"
+    }), "\n", _jsx(_components.p, {
+      children: "git을 처음 접할때는 도대체 뭐하는 녀석인지 감도 잡히지 않았지만 1년 사이에 생각나는데로 사용할 수 있게 된 지금에서는 굉장히 편리함을 느끼고 있습니다. 아직 모르는게 많아 찾아보고 테스트해보고 익히고 있지만 계속해서 습관처럼 사용하다보니 조금씩 이해도가 깊어지는 것을 몸소 느낍니다."
+    }), "\n", _jsx(_components.p, {
+      children: "특히나 git 같은 버전관리 툴의 경우에는 협업에서 거의 필수로 사용하기 때문에 본인이 어떠한 포지션인지를 떠나서 중요하다고 생각됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: "나의 포지션이 백엔드라고 해서 본인의 분야만 파고드는 마인드가 좋을 수 있지만, 다른 포지션은 어떻게 진행하는지, 무슨 툴을 사용하는지, 내가 하면 어떻게 할 수 있는지를 생각하면서 필요한 지식을 습득하는 것도 중요한 것 같습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "특히나 협업 툴에 관련해서는 꼭 알아두어야겠죠 😊"
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"[GIT] git push commit 수정하기\",\"description\":\"Commit 수정\\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\\n위 순번에 따라 커멘드를 입력하고 수정하는 절차가 좀 늘어나거나 명령을 바꿔서 써줘야하는 번거로움이 있다고 생각이 듭니다.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/blog/git-edit-commit/\",\"image\":\"https://kkn1125.github.io/assets/images/post/covers/TIL-git.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2023-06-05T15:45:44.000Z\",\"dateModified\":\"2023-06-01T02:36:27.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"전체 글\",\"item\":\"https://kkn1125.github.io/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"[GIT] git push commit 수정하기\",\"item\":\"https://kkn1125.github.io/blog/git-edit-commit/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/git-edit-commit/","title":"[GIT] git push commit 수정하기","date":"2023-06-05 15:45:44 +0000","modified":"2023-06-01 02:36:27 +0000","author":"Kimson","description":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 따라 커멘드를 입력하고 수정하는 절차가 좀 늘어나거나 명령을 바꿔서 써줘야하는 번거로움이 있다고 생각이 듭니다.","categories":["git"],"tags":["git","push","commit","til"],"image":"/assets/images/post/covers/TIL-git.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"d327d481-34b8-8a12-af2a-66469d9f8402","type":"blog","nextPostId":"bd533c04-1700-8c4e-a75d-da71bead36fd","nextSource":"tag","sharedTag":"git"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[GIT] git push commit 수정하기 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"git, push, commit, til, git, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"git"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2023-06-05 15:45:44 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-06-01 02:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"git"}],["$","meta","18",{"name":"article:tag","content":"git, push, commit, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/git-edit-commit/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[GIT] git push commit 수정하기 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/git-edit-commit/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-git.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[GIT] git push commit 수정하기"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2023-06-05 15:45:44 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-06-01 02:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"git"}],["$","meta","36",{"property":"article:tag","content":"git"}],["$","meta","37",{"property":"article:tag","content":"push"}],["$","meta","38",{"property":"article:tag","content":"commit"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[GIT] git push commit 수정하기 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-git.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],"$L2d","$L2e"],"error":null,"digest":"$undefined"}
-2f:I[80622,[],"IconMark"]
-2d:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-2e:["$","$L2f","47",{}]
+a:{"metadata":[["$","title","0",{"children":"[GIT] git push commit 수정하기 | devkimson"}],["$","meta","1",{"name":"description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"git, push, commit, til, git, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"git"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2023-06-05 15:45:44 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-06-01 02:36:27 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"git"}],["$","meta","18",{"name":"article:tag","content":"git, push, commit, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/git-edit-commit/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[GIT] git push commit 수정하기 | devkimson"}],["$","meta","23",{"property":"og:description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/git-edit-commit/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-git.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[GIT] git push commit 수정하기"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2023-06-05 15:45:44 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-06-01 02:36:27 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"git"}],["$","meta","36",{"property":"article:tag","content":"git"}],["$","meta","37",{"property":"article:tag","content":"push"}],["$","meta","38",{"property":"article:tag","content":"commit"}],["$","meta","39",{"property":"article:tag","content":"til"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[GIT] git push commit 수정하기 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"Commit 수정\n매번 사용하는 커멘드가 아니면 한 번 써봤더라도 잊기마련입니다. 이번에는 커밋 메세지를 수정하는 것에 대해 짧게 기록하려합니다.\n커밋을 수정하고자 할 때는 크게 세 가지가 있다고 생각합니다.\n1. 아직 푸시 하지 않은 커밋 메세지 수정 2. 방금 푸시 한 커밋 메세지 수정 3. 예전에 푸시했던 커밋 메세지 수정\n위 순번에 ..."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-git.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}],["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}],"$L1b"],"error":null,"digest":"$undefined"}
+1c:I[80622,[],"IconMark"]
+1b:["$","$L1c","47",{}]
 f:"$a:metadata"

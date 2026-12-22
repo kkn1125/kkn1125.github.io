@@ -7,49 +7,440 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","aws-nginx01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","aws-nginx01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","aws-nginx01","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"aws-nginx01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"aws-nginx01"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","aws-nginx01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","aws-nginx01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","aws-nginx01","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+19:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"aws-nginx01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+1a:T4c73,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    h4: "h4",
+    hr: "hr",
+    img: "img",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "aws-ec2--nginx-설정",
+      children: "AWS EC2 + NGINX 설정"
+    }), "\n", _jsx(_components.p, {
+      children: "Nginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁니다."
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "자세한 내용을 꼭 공식 홈페이지나 포스팅 하단 링크의 블로그 등의 글을 보시는 것을 추천합니다. 다소 두서 없이 적혀 있는 점 양해바랍니다. 더 다듬어 놓도록 하겠습니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "aws-ec2-생성",
+      children: "AWS EC2 생성"
+    }), "\n", _jsx(_components.p, {
+      children: "AWS EC2 생성하는 것을 그렇게 어려운 부분이 없습니다. 뭐든지 다 초기에 만들어 내는 것을 누구나 하지만 그 과정 중에 잘 제어 하는지 중요하다고 생각합니다. 특히나 \"잘 알고 제어하는 것\"이 베스트겠지요."
+    }), "\n", _jsx(_components.p, {
+      children: "이번 포스팅부터 정리할 내용은 Spring boot + React(Typescript) 프로젝트를 빌드한 후의 기록입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "즉, AWS EC2 인스턴스 생성부터 NGINX로 빌드한 프로젝트를 연결하고 도메인을 얻어 네임스페이스를 설정하는 등의 과정을 기록할 예정입니다. 계속해서 얻는 정보로 정리가 되는데로 포스팅도 같이 정리해 나갈 예정입니다."
+    }), "\n", _jsx(_components.h3, {
+      id: "필요한-툴",
+      children: "필요한 툴"
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "mobaXterm"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "회사에 있을 당시 리더님이 쓰시던 걸 보고 한 번 써봤는데요. 아직까지는 크게 유용한가는 모르겠습니다. 이제 막 써봐서 그런지 모르겠지만요."
+    }), "\n", _jsx(_components.h3, {
+      id: "인스턴스-생성",
+      children: "인스턴스 생성"
+    }), "\n", _jsx(_components.p, {
+      children: "인스턴스 생성은 아래의 이미지를 따라 진행해서 생성합니다. aws에 접속해서 회원가입 -> 로그인을 하고 인스턴스 시작을 클릭합니다."
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "현재 기록되는 것은 2022-08-15일 기준입니다. 조금씩 ui가 변할 수 있으니 참고바랍니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184479062-71b54618-cebd-48c8-a0d6-dcd6e738a3fd.png",
+        alt: "인스턴스 생성 1"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184479112-f6f20d2d-811b-4a46-8bed-e6862555d02a.png",
+        alt: "인스턴스 생성 2"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이름을 지정하구요. 우리의 돈은 소중하니까 프리티어로 진행합니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184479120-1ec0d686-53ba-4292-a37c-f6a3f1b3be06.png",
+        alt: "인스턴스 생성 3"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "키페어를 등록합니다. 저는 프로젝트를 위해 키페어를 생성해 두었습니다. 없다면 \"새 키페어 생성\"을 눌러 생성합니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184644947-2e17b1fc-fda6-465d-b91e-d893b1c17536.png",
+        alt: "인스턴스 생성 4"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "여기서 보안 그룹은 이후에 통신할 포트번호를 설정하는 부분입니다. 예를 들어 MongoDB를 사용한다면 27017포트 또한 등록해주어야 합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "위 이미지는 내용이 조금 잘렸지만 보강해서 적어두겠습니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "3000 ::0 - react"
+      }), "\n", _jsx(_components.li, {
+        children: "443 0.0.0.0, ::0 - https 를 사용하기 위함"
+      }), "\n", _jsx(_components.li, {
+        children: "80 ::0"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "나머지 설정은 건드릴 필요가 없으므로 그냥 \"인스턴스 시작\"합니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184479345-6f516340-ff23-49f6-aa4e-5bb026807d67.png",
+        alt: "인스턴스 생성 5"
+      })
+    }), "\n", _jsx(_components.h2, {
+      id: "mobaxterm으로-ec2-서버-접근",
+      children: "mobaXterm으로 ec2 서버 접근"
+    }), "\n", _jsx(_components.p, {
+      children: "mobaXterm을 설치해야 합니다. 저는 chocolatey를 사용하기 때문에 chocolatey로 받는 방법을 정리하겠습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: ["choco ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " mobaxterm\n"]
+        })
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["그래도 choco를 안쓰시는 분을 위해 ", _jsx(_components.a, {
+        href: "https://mobaxterm.mobatek.net/download-home-edition.html",
+        children: "이 링크"
+      }), "에서 설치하여 사용하기 바랍니다. 버튼 둘 중 아무거나 받으시면 됩니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "mobaXterm을 실행하면 아래와 같은 창이 뜹니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184646569-6ad92552-cda4-4a69-b288-b1a5425069f0.png",
+        alt: "mobaXterm 1"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "세션을 생성합니다. 그러면 다음과 같은 창이 뜨는데 ec2 인스턴스에 있는 퍼블릭 ipv4 주소를 가져옵니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184647045-728e2d0d-6627-449e-87ed-0b5df987b32e.png",
+        alt: "mobaXterm 2"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "그리고 session에 붙여넣고 OK 합니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184646787-d448427d-b937-4b94-9e03-66f52b1b320e.png",
+        alt: "mobaXterm 3"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "그러고 나면 session ip주소로 이름이 지정되는데 저는 kimson으로 이름을 바꿔 진행하였습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "kimson을 더블클릭하면 login as : 가 나오는데 초기 값은 ec2-user입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "이제 로그인 되면 ec2서버에 접속 완료입니다."
+    }), "\n", _jsx(_components.h3, {
+      id: "tomcat--gradle--java-openjdk-설치",
+      children: "tomcat + gradle + java openJDK 설치"
+    }), "\n", _jsx(_components.p, {
+      children: "jdk는 1.8과 11을 모두 설치하고 버전 관리하는 방법으로 하겠습니다. 이제 서버에 접속했으니 아무것도 없는 곳에 java와 node nginx, tomcat을 설치해야 합니다. 물론 git도."
+    }), "\n", _jsx(_components.p, {
+      children: "yum을 업데이트 해줍니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " yum update ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-y"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "java-openjdk-설치",
+      children: "java openJDK 설치"
+    }), "\n", _jsx(_components.p, {
+      children: "먼저 설치가능한 jdk를 확인합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsx(_components.span, {
+          className: "code-line",
+          children: "yum list java*jdk-devel\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# or"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " yum list ", _jsx(_components.span, {
+            className: "token operator",
+            children: "|"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "grep"
+          }), " jdk\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "전 첫 번째 명령줄 사용했습니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184648454-7ea874c3-3d39-4ba3-8fb7-ddd3ace3dc63.png",
+        alt: "openJDK 1"
+      })
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " yum ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " java-1.8.0-openjdk-devel.x86_64 ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-y"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "먼저 openJDK 8을 받았습니다. 설치가 잘 되었는지 버전을 찍어 확인해봅니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184649180-fb7858fb-8355-4151-903d-9bb4816d4f22.png",
+        alt: "openJDK 2"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "잘 설치가 되었네요. 그 다음으로 openJDK 11을 받읍시다. openJDK 11은 amazon-linux-extras로 설치해야합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " amazon-linux-extras ", _jsx(_components.span, {
+            className: "token function",
+            children: "install"
+          }), " java-openjdk11 ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-y"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "현재 만들어진 프로젝트가 11버전을 사용하기 때문에 저는 11버전으로 변경하겠습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " alternatives ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "--config"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "java"
+          }), "\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "변경하고자 하면 아래 이미지처럼 친절하게 선택지를 주면서 변경시켜줍니다."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184649729-d12d0310-5988-4b5a-a6e2-791698df9c46.png",
+        alt: "openJDK 3"
+      })
+    }), "\n", _jsx(_components.h4, {
+      id: "tomcat-설치",
+      children: "tomcat 설치"
+    }), "\n", _jsxs(_components.p, {
+      children: ["이제 톰캣을 설치할 차례 입니다. ", _jsx(_components.a, {
+        href: "https://tomcat.apache.org/download-90.cgi",
+        children: "이 링크"
+      }), "에서 tar.gz를 받습니다. 저는 9버전을 쓰기때문에 9를 받지만 본인이 한 프로젝트가 몇 버전의 톰캣을 사용하는지 보시고 맞는 버전을 쓰시기 바랍니다."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184650146-92030f8c-c540-4673-8200-8b5128af8e3e.png",
+        alt: "tomcat9 1"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "혹은 아래의 명령줄로 설치합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "curl"
+          }), " ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-o"
+          }), " apache-tomcat-9.0.65.tar.gz https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.65/bin/apache-tomcat-9.0.65.tar.gz\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "설치되면 zip파일을 까줍니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "tar"
+          }), " xvfz apache-tomcat-9.0.65.tar.gz\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "압축 해제한 디렉토리를 옮겨줍니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "mv"
+          }), " apache-tomcat-9.0.65 /usr/local/tomcat9.0\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "이제 설정이 끝났으니 실행해서 정상작동하는지 봅니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "sudo"
+          }), " /usr/local/tomcat9.0/bin/startup.sh\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.img, {
+        src: "https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png",
+        alt: "tomcat9 2"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "주소에 자신의 인스턴스의 퍼블릭 ipv4주소에 톰캣 포트인 8080을 작성해서 접속하면 위와 같은 이미지가 나오면 성공입니다."
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["길어 질 것 같아 다음 포스팅에 계속하겠습니다. ", _jsx(_components.a, {
+          href: "https://kkn1125.github.io/aws-nginx02",
+          children: "[>> Nginx + domain 설정]"
+        })]
+      }), "\n"]
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsx(_components.p, {
+      children: "📚 함께 보면 좋은 내용"
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://velog.io/@bonjaski0989/AWS-EC2-Linux-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%86%B0%EC%BA%A3-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0",
+        children: "Anggum님::[AWS] EC2 Linux2 환경에서 톰캣 설치하기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://kitty-geno.tistory.com/26",
+        children: "venh님::AWS | EC2 Tomcat (톰캣) 설치하기"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://stackoverflow.com/questions/59430965/aws-how-to-install-java11-on-an-ec2-linux-machine",
+        children: "Stackoverflow::AWS - How to install java11 on an EC2 Linux machine?"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01\",\"description\":\"AWS EC2 + NGINX 설정\\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁니다.\",\"mainEntityOfPage\":\"https://kkn1125.github.io/blog/aws-nginx01/\",\"image\":\"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png\",\"author\":{\"@type\":\"Person\",\"name\":\"Kimson\"},\"datePublished\":\"2022-08-15T22:16:59.000Z\",\"dateModified\":\"2023-09-05T13:19:04.000Z\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://kkn1125.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"전체 글\",\"item\":\"https://kkn1125.github.io/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01\",\"item\":\"https://kkn1125.github.io/blog/aws-nginx01/\"}]}]}"}}],["$","$L19",null,{"source":{"compiledSource":"$1a","frontmatter":{"slug":"/aws-nginx01/","title":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01","date":"2022-08-15 22:16:59 +0000","modified":"2023-09-05 13:19:04 +0000","author":"Kimson","description":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁니다.","categories":["deploy"],"tags":["aws","ec2","nginx","spring boot","react","til"],"image":"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"14684009-bf91-879f-a5f0-0f17bfecdf06","type":"blog","nextPostId":"0bd325d6-b108-853c-a13b-7c90e2ac8815","nextSource":"tag","sharedTag":"ec2"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"aws, ec2, nginx, spring boot, react, til, deploy, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"deploy"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-08-15 22:16:59 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:19:04 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"deploy"}],["$","meta","18",{"name":"article:tag","content":"aws, ec2, nginx, spring boot, react, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/aws-nginx01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson"}],["$","meta","23",{"property":"og:description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/aws-nginx01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-08-15 22:16:59 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:19:04 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"deploy"}],["$","meta","36",{"property":"article:tag","content":"aws"}],["$","meta","37",{"property":"article:tag","content":"ec2"}],["$","meta","38",{"property":"article:tag","content":"nginx"}],["$","meta","39",{"property":"article:tag","content":"spring boot"}],["$","meta","40",{"property":"article:tag","content":"react"}],["$","meta","41",{"property":"article:tag","content":"til"}],["$","meta","42",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","43",{"name":"twitter:title","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson"}],["$","meta","44",{"name":"twitter:description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],"$L2d","$L2e","$L2f","$L30","$L31"],"error":null,"digest":"$undefined"}
-32:I[80622,[],"IconMark"]
-2d:["$","meta","45",{"name":"twitter:image","content":"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png"}]
-2e:["$","link","46",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
-2f:["$","link","47",{"rel":"icon","href":"/favicon/favicon.ico"}]
-30:["$","link","48",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-31:["$","$L32","49",{}]
+a:{"metadata":[["$","title","0",{"children":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson"}],["$","meta","1",{"name":"description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"aws, ec2, nginx, spring boot, react, til, deploy, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"deploy"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-08-15 22:16:59 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:19:04 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"deploy"}],["$","meta","18",{"name":"article:tag","content":"aws, ec2, nginx, spring boot, react, til"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/aws-nginx01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson"}],["$","meta","23",{"property":"og:description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/aws-nginx01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-08-15 22:16:59 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:19:04 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"deploy"}],["$","meta","36",{"property":"article:tag","content":"aws"}],["$","meta","37",{"property":"article:tag","content":"ec2"}],["$","meta","38",{"property":"article:tag","content":"nginx"}],["$","meta","39",{"property":"article:tag","content":"spring boot"}],["$","meta","40",{"property":"article:tag","content":"react"}],["$","meta","41",{"property":"article:tag","content":"til"}],["$","meta","42",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","43",{"name":"twitter:title","content":"[AWS] AWS EC2 + NGINX + Spring boot + React 환경 01 | devkimson"}],["$","meta","44",{"name":"twitter:description","content":"AWS EC2 + NGINX 설정\nNginx를 처음 사용해보면서 느낀 점은 정말 많은 부분을 디테일하게 알아야 하는 것을 느꼈습니다. 솔직히 검색하면서 따라하긴 했지만 아직도 잘 모르겠습니다.\n이번에 AWS EC2에 서버를 구축하기 위해 여러 삽질을 좀 했습니다. 저와 같은 삽질을 하는 분께 도움이 되고자, 저 또한 까먹지 않고자 기록으로 남깁..."}],"$L1b","$L1c","$L1d","$L1e","$L1f"],"error":null,"digest":"$undefined"}
+20:I[80622,[],"IconMark"]
+1b:["$","meta","45",{"name":"twitter:image","content":"https://user-images.githubusercontent.com/71887242/184652361-cb358ded-4026-4667-9a53-8c883cffae28.png"}]
+1c:["$","link","46",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}]
+1d:["$","link","47",{"rel":"icon","href":"/favicon/favicon.ico"}]
+1e:["$","link","48",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1f:["$","$L20","49",{}]
 f:"$a:metadata"

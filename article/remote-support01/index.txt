@@ -7,47 +7,325 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","article","remote-support01",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","remote-support01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","remote-support01","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","3042","static/chunks/app/article/%5Bslug%5D/layout-50845a8e6b5b7c4f.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","4225","static/chunks/app/article/%5Bslug%5D/page-ca03c7f36f8b3050.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"article","slug":"remote-support01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"article","slug":"remote-support01"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","article","remote-support01",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","remote-support01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","remote-support01","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","3042","static/chunks/app/article/%5Bslug%5D/layout-5765e04016610427.js"],"default"]
+1a:I[59371,["4225","static/chunks/app/article/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"article","slug":"remote-support01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+19:T610,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고","description":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝트 성격 상 로컬에서 서비스 됩니다. 유니티 클라이언트와 TCP서버, API 서버가 하나의 세트로 제공 되는 서비스입니다. 총 프로그램이 세 개 입니다. 이걸 간략하게 \"운영 프로그램\"이라 하겠습니다.","mainEntityOfPage":"https://kkn1125.github.io/article/remote-support01/","image":"https://kkn1125.github.io/assets/images/post/covers/dalle-til-cover-edit.png","author":{"@type":"Person","name":"Kimson"},"datePublished":"2024-11-10T15:48:57.000Z","dateModified":"2024-11-10T15:48:57.000Z"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://kkn1125.github.io/"},{"@type":"ListItem","position":2,"name":"실험실","item":"https://kkn1125.github.io/article/"},{"@type":"ListItem","position":3,"name":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고","item":"https://kkn1125.github.io/article/remote-support01/"}]}]}1b:T5003,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.p, {
+      children: "다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다."
+    }), "\n", _jsx(_components.p, {
+      children: "진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다."
+    }), "\n", _jsx(_components.h1, {
+      id: "첫-서비스-장애-대응",
+      children: "첫 서비스 장애 대응"
+    }), "\n", _jsx(_components.p, {
+      children: "프로젝트 성격 상 로컬에서 서비스 됩니다. 유니티 클라이언트와 TCP서버, API 서버가 하나의 세트로 제공 되는 서비스입니다. 총 프로그램이 세 개 입니다. 이걸 간략하게 \"운영 프로그램\"이라 하겠습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "메인 PC에 TCP와 API, n개의 클라이언트가 메인 PC에 연결되는 구조입니다. 로컬 환경이기 때문에 클라이언트 PC에서 메인 PC를 찾으려면 고정 IP가 필요합니다. 때문에 브로드캐스트 IP에 근접하고 보다 작은 IP를 채택하게 되었지요."
+    }), "\n", _jsx(_components.p, {
+      children: "제한된 환경 속에서 원격 지원하기에는 꽤 난도가 높다고 생각했습니다. 처음 원격 대응하면서 발생했던 문제들과 꽤 많은 시간을 허비한 특수한 환경 문제와 유니티 관련한 문제를 기록하면서 회고하고자 합니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "pc마다-다른-문제-상황",
+      children: "PC마다 다른 문제 상황"
+    }), "\n", _jsx(_components.p, {
+      children: "인터넷이 있거나 없는 와이파이 환경과 LAN선을 연결한 환경을 모두 테스트 해보고 메뉴얼을 작성 했음에도 예외적인 상황이 꼭 발생합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "모든 것을 한 번에 예측하기란 욕심이란 생각도 들면서, 한편으론, 충분히 대처하고 방안을 마련해야한다는 두 가지 이해가 충돌하게 됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: "조금이나마 머리가 정리된 현재는, 원격 지원을 위해서 최대한 문제 상황을 만들어보고 어떻게 해결해야하는지 숙지하는게 최선이라 생각합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "그래서 다양한 경우의 문제를 최대한 비개발자의 입장이 되어 \"설마\"하는 상황들을 계속해서 만들었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "점점 문제를 제시하고 해결 방안을 정리하다보면 메뉴얼이 따라서 생깁니다. 저를 위한 메뉴얼이기도 하고, 서비스를 사용하는 사용자를 위한 메뉴얼이기도 하지요."
+    }), "\n", _jsx(_components.h3, {
+      id: "보안-프로그램은-누굴-위한-보안인가",
+      children: "보안 프로그램은 누굴 위한 보안인가"
+    }), "\n", _jsx(_components.p, {
+      children: "\"운영 프로그램\"을 배포하고 의뢰사의 각 담당자가 메뉴얼을 보고 설치 및 실행, 테스트를 진행하는 구조였습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "처음 원격 지원을 하다보니 사내에 원격 지원에 대한 메뉴얼이나 노하우는 전무한 상태였습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "단순히 프로그램 설정이 아닌 각 PC의 다양한 환경을 빠르게 파악하고 어떤 부분이 문제인지 찾고 해결해야하는 정확성과 속도가 중요한 일이었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "그 와중에 가장 스트레스를 많이 준 프로그램이 각 PC에 설치된 다양한 보안 프로그램들이었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "특히나 말 많은(?) 안랩, V3의 경우 방화벽을 차단하는 기능이 있어 인바운드를 차단하는 상황이 발생합니다. 처음 겪을 때는 도대체 뭐가 문제인지 가늠이 안 됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: "끄거나 제거하면 속이 편하지만 남의 PC의 보안 프로그램이기 때문에 원격 지원자 입장에서 바람직하다고는 볼 수 없겠지요."
+    }), "\n", _jsx(_components.p, {
+      children: "때문에 해당 PC에 보안 프로그램이 없다면 PC 방화벽 인바운드를 허용해주거나, V3 또는 보안 프로그램 설정에 잘 찾아보면 방화벽 허용 또는 인바운드 허용 설정으로 해결해주어야합니다."
+    }), "\n", _jsx(_components.h3, {
+      id: "배치-프로그램에-익숙해져야-한다",
+      children: "배치 프로그램에 익숙해져야 한다"
+    }), "\n", _jsx(_components.p, {
+      children: "의뢰사에 운영 프로그램을 배포하고 나면 그 시점부터는 개발을 몰라도 해당 프로그램을 실행할 수 있어야합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "때문에 의뢰사 측의 특수한 로컬 서비스 환경을 고려하여 배치 스크립트를 작성하는 일이 꽤 많았습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "고정 IP를 설정하거나 유동 IP로 자동 설정 시 다시 DHCP 할당으로 돌리는 등 윈도우 체제의 명령을 어느정도 숙지해야 편합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "고정 IP뿐 아니라 DNS서버 주소 설정 등의 상황도 신경써야합니다. 혹은 현재 IP 설정 시 이더넷이 연결된 상황인지, Wi-Fi의 IP의 서브넷마스크가 무엇인지 등을 자동화할 수 있어야합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "자주 사용했던 명령은 다음과 같습니다."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "netsh"
+      }), "\n", _jsx(_components.li, {
+        children: "netstat"
+      }), "\n", _jsx(_components.li, {
+        children: "Compress-Archive"
+      }), "\n", _jsx(_components.li, {
+        children: "Extract-Archive"
+      }), "\n", _jsx(_components.li, {
+        children: "ipconfig"
+      }), "\n", _jsx(_components.li, {
+        children: "if ... else"
+      }), "\n", _jsx(_components.li, {
+        children: "while ... do"
+      }), "\n", _jsx(_components.li, {
+        children: "echo"
+      }), "\n", _jsx(_components.li, {
+        children: "mv"
+      }), "\n", _jsx(_components.li, {
+        children: "cp"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "이외에도 실행창에서 입력하는 wf.msc 등 여러 가지를 알고 있으면 대응에 좀 더 수월할것이라 생각이 듭니다."
+    }), "\n", _jsx(_components.p, {
+      children: "원격 대응하면서 이것저것 찾고 반복하다보니 저도 모르는 사이 공부가 되면서 네트워크가 어떤 원리로 돌아가는지 절로 이해가 되었습니다. \"왜\" 그런지는 이론을 곁들여야겠지요."
+    }), "\n", _jsx(_components.h2, {
+      id: "주요-문제-상황과-해결",
+      children: "주요 문제 상황과 해결"
+    }), "\n", _jsx(_components.p, {
+      children: "원격 대응하면서 자주 발생하고 특수했던 상황을 네 가지만 정리해보겠습니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "보안 프로그램에 의한 방화벽 차단"
+      }), "\n", _jsx(_components.li, {
+        children: "IP 고정, 유동 설정 배치 스크립트 작성"
+      }), "\n", _jsx(_components.li, {
+        children: "인터넷 미연결 환경 설정"
+      }), "\n", _jsx(_components.li, {
+        children: "기타 데이터베이스 설치 문제"
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      id: "보안-프로그램-방화벽-차단-대응",
+      children: "보안 프로그램 방화벽 차단 대응"
+    }), "\n", _jsx(_components.p, {
+      children: "어떤 보안 프로그램이 설치되어 있는지, 어느 보안 프로그램이 방화벽을 차단하고 있는지 먼저 파악해야합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "대표적으로 안랩 계열의 보안 프로그램을 끄거나 특정 프로그램의 방화벽 차단을 허용해서 문제가 되는 보안 프로그램을 찾습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "이 과정을 통해서 어떤 보안 프로그램이 문제인지 찾으면서 동시에 해결 가능합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "보안 프로그램 문제가 아니라면 PC의 방화벽 인바운드 규칙에서 들어오는 특정 포트를 열어주어야 합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "특히 로컬에서 연결되는 포트의 경우 PC 방화벽 인바운드가 아닌 보안 프로그램 영향일 확률이 가장 큽니다."
+    }), "\n", _jsx(_components.h3, {
+      id: "고정-유동-ip-설정",
+      children: "고정, 유동 IP 설정"
+    }), "\n", _jsx(_components.p, {
+      children: "고정 IP 설정의 경우 다음과 같은 명령으로 설정합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsx(_components.code, {
+        className: "language-bash code-highlight",
+        children: _jsxs(_components.span, {
+          className: "code-line",
+          children: ["netsh interface ", _jsx(_components.span, {
+            className: "token function",
+            children: "ip"
+          }), " ", _jsx(_components.span, {
+            className: "token builtin class-name",
+            children: "set"
+          }), " address ", _jsx(_components.span, {
+            className: "token assign-left variable",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "'Wi-Fi'"
+          }), " static ", _jsx(_components.span, {
+            className: "token number",
+            children: "192.168"
+          }), ".0.254 ", _jsx(_components.span, {
+            className: "token number",
+            children: "255.255"
+          }), ".255.0 ", _jsx(_components.span, {
+            className: "token number",
+            children: "192.168"
+          }), ".0.1\n"]
+        })
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "192.168.0.254는 고정할 IP이고, 그 뒤에 순서대로 서브넷마스크, 네트워크 주소입니다. Wi-Fi IP를 고정할 때 주의 점은 해당 공유기가 인터넷이 연결되었고, 인터넷 사용이 가능해야한다면 DNS서버도 맞춰주어야 합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: ["netsh interface ", _jsx(_components.span, {
+            className: "token function",
+            children: "ip"
+          }), " ", _jsx(_components.span, {
+            className: "token builtin class-name",
+            children: "set"
+          }), " dns ", _jsx(_components.span, {
+            className: "token assign-left variable",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"Wi-Fi\""
+          }), " static ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "dns_addr", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), " primary no\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["netsh interface ", _jsx(_components.span, {
+            className: "token function",
+            children: "ip"
+          }), " ", _jsx(_components.span, {
+            className: "token function",
+            children: "add"
+          }), " dns ", _jsx(_components.span, {
+            className: "token assign-left variable",
+            children: "name"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token string",
+            children: "\"Wi-Fi\""
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "sub_dns_addr", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), " ", _jsx(_components.span, {
+            className: "token assign-left variable",
+            children: "index"
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), _jsx(_components.span, {
+            className: "token number",
+            children: "2"
+          }), " no\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "static이 붙은 DNS서버 주소가 메인이고, 아래 index=2로 설정한 부분이 서브 DNS서버 주소입니다. 주의할 부분이 메인 DNS서버 주소 등록 시 set 명령이지만 서브 DNS서버 주소 설정은 add입니다. 이 부분 잘못 적으면 설정이 안됩니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["이 명령을 조금 편하게 사용자 설정에 따라 고정 IP를 지정하고자 한다면 사용자 입력을 받는 ", _jsx(_components.code, {
+        children: "set /p"
+      }), "와 if 또는 switch 등을 섞어서 사용자 입력된 고정 IP의 옥탯 검증과 nslookup을 이용한 dns서버 판별 및 자동 할당 등을 고려해 괜찮은 배치 스크립트를 작성할 수 있습니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "만일 한글이 제대로 출력되지 않는다면 chcp 설정을 해주시고, 혹시 bat파일이 아닌 bash, sh로 실행한다면 chcp.com으로 설정하시면 한글이 정상 출력됩니다."
+    }), "\n", _jsx(_components.h3, {
+      id: "인터넷-미연결-환경-설정",
+      children: "인터넷 미연결 환경 설정"
+    }), "\n", _jsx(_components.p, {
+      children: "이 부분이 가장 답답하고 힘든 부분이었습니다. 인터넷이 연결되지 않은 공유기 환경을 예측해야하고, 연결된 인터넷이 있는 환경 또한 동작되는 것을 확인해야하기 때문입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "현재 핫스팟 또는 와이파이에 연결된 상태에서 현재 IP로 운영 프로그램의 설정을 변경하고 실행한 후 문제점을 파악합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "인터넷이 연결되지 않은 공유기에 와이파이 연결했을 때 정상 동작하도록 운영 프로그램의 IP 설정을 돌려놓고, 문제가 발생한 부분의 조치를 취한 다음 원격을 끊고 이후 상황을 계속 주시합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "문제가 해결되지 않으면 이 과정을 계속해서 반복합니다."
+    }), "\n", _jsx(_components.p, {
+      children: "대부분 프로그램 문제가 아닌 이상 수 분에서 수 십분 내로 해결됩니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "회고",
+      children: "회고"
+    }), "\n", _jsx(_components.p, {
+      children: "겪었던 문제 상황과 느낌을 그대로 적다보니 두서 없이 써내렸습니다. 원격 지원이 쉽지 않고, 전문적으로 하시는 분들이 대단하다는 생각 밖에 안듭니다."
+    }), "\n", _jsx(_components.p, {
+      children: "이번에 원격으로 장애 대응을 하면서 많은 것을 느끼고 배웠습니다. 비개발자에게 어떻게 설명해야 이해가 쉬울지, 어떤 어휘가 더 와닿는지, 그리고 예시를 드는 설명이 얼마나 설득력이 있는지 다시 알게 되었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "문제가 발생했을 때 어느 부분부터 점검해야하는지, 특정한 상황에서 어느 부분이 문제인지 찾는 능력이 이전 보다 향상되었다고 느낍니다. 정확하지는 않지만 어디를 봐야 해결될 지 정도는 보입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "개발한 프로그램만 테스트할 게 아니라 보안 프로그램이나 PC의 운영체제별 환경에 대한 테스트 또한 진행되어야한다는 저만의 메뉴얼도 생겼고, 모니터링이나 배치 또는 쉘 스크립트를 이용한 자동화와 방화벽과 이벤트 로그등에 관심을 가지는 계기가 되었습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "개인적으로 배치 파일과 쉘 스크립트에 대한 이해가 늘었고, 이번 기회에 개인화된 자동화 스크립트를 만들어 두었기 때문에 이 파일을 조금 씩 디밸롭하면서 다른 프로젝트에 사용하면 좋겠다는 생각이 듭니다."
+    }), "\n", _jsx(_components.p, {
+      children: "원격 지원하면서 잘했다고 생각이 드는 부분은 원격 지원하면서 여러 명령을 알아보고 직접 사용해본 경험으로 사용해보지 못했거나 별로 경험이 없던 명령을 많이 숙지하게 됐습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "또한 방화벽 설정이나 네트워킹에 대한 이해가 조금 향상된 덕분에 클라이언트 연결과 공유기 연결 문제에 대한 처리가 좋았다고 생각됩니다."
+    }), "\n", _jsx(_components.p, {
+      children: "아쉬운 점을 네트워킹에 대한 이해도를 얻었지만 실제로 반영하는 것이 미숙하다는 점입니다."
+    }), "\n", _jsx(_components.p, {
+      children: "정상적으로 IP가 설정되어 있지만 고정 IP 설정이 되지 않았던 상황이 있는데, IP 충돌이나 보안 프로그램 문제로 인식하지 못하고 한참 헤맨 부분이 가장 아쉽습니다. 결국에는 이더넷 IP가 이미 설정된 상황이었기 때문에 이더넷 IP를 DHCP로 돌려놓고 Wi-Fi IP를 고정하여 잘 해결했습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "개선 되어야 할 점으로는 각 보안 프로그램과 운영체제 및 같은 윈도우지만 이미 연결되었던 와이파이의 자동 연결 문제나 여러 환경적 제약에 따른 테스트를 더욱 진행하고 사용자 메뉴얼에 추가해야겠다는 생각이 듭니다."
+    }), "\n", _jsx(_components.p, {
+      children: "또한 IP설정 스크립트에 불필요한 과정이나 굳이 출력하지 않아도 되는 문구 등을 정리해서 자동화 스크립트를 보완할 필요가 있다고 느낍니다."
+    }), "\n", _jsx(_components.p, {
+      children: "원격 지원을 하면서 여러 스킬과 이론을 배웠고, 비개발자 인원과 어떻게 소통해야 좋은지, 메뉴얼을 작성할 때 어떤 부분을 고려해야하는지, 문제 발생 시 어떻게 대응해야하는 지를 배웠습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "제 자신을 위한 회고이지만 누군가 저와 같은 상황에 놓여있다면 조금이라도 도움이 되었으면 합니다. 😊"
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],["$","$L1a",null,{"source":{"compiledSource":"$1b","frontmatter":{"slug":"/remote-support01/","title":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고","date":"2024-11-10 15:48:57 +0000","modified":"2024-11-10 15:48:57 +0000","author":"Kimson","description":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝트 성격 상 로컬에서 서비스 됩니다. 유니티 클라이언트와 TCP서버, API 서버가 하나의 세트로 제공 되는 서비스입니다. 총 프로그램이 세 개 입니다. 이걸 간략하게 \"운영 프로그램\"이라 하겠습니다.","categories":["support"],"tags":["til","production","shell","bat","firewall"],"image":"/assets/images/post/covers/dalle-til-cover-edit.png","rating":4.5,"featured":true,"published":true,"id":"8e792fe8-8f11-8525-ab9a-ea68ca1fcaf0","type":"article"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson | devkimson"}],["$","meta","1",{"name":"description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"til, production, shell, bat, firewall, support, 아티클, 기술문서, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"support"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"support"}],["$","meta","18",{"name":"article:tag","content":"til, production, shell, bat, firewall"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/article/remote-support01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson | devkimson"}],["$","meta","23",{"property":"og:description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/article/remote-support01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/dalle-til-cover-edit.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"support"}],["$","meta","36",{"property":"article:tag","content":"til"}],["$","meta","37",{"property":"article:tag","content":"production"}],["$","meta","38",{"property":"article:tag","content":"shell"}],["$","meta","39",{"property":"article:tag","content":"bat"}],["$","meta","40",{"property":"article:tag","content":"firewall"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/dalle-til-cover-edit.png"}],"$L2d","$L2e","$L2f"],"error":null,"digest":"$undefined"}
-30:I[80622,[],"IconMark"]
-2d:["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}]
-2e:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-2f:["$","$L30","47",{}]
+a:{"metadata":[["$","title","0",{"children":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson"}],["$","meta","1",{"name":"description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"til, production, shell, bat, firewall, support, 실험실, 기술문서, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"support"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"support"}],["$","meta","18",{"name":"article:tag","content":"til, production, shell, bat, firewall"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/article/remote-support01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson | devkimson"}],["$","meta","23",{"property":"og:description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/article/remote-support01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/dalle-til-cover-edit.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2024-11-10 15:48:57 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"support"}],["$","meta","36",{"property":"article:tag","content":"til"}],["$","meta","37",{"property":"article:tag","content":"production"}],["$","meta","38",{"property":"article:tag","content":"shell"}],["$","meta","39",{"property":"article:tag","content":"bat"}],["$","meta","40",{"property":"article:tag","content":"firewall"}],["$","meta","41",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","42",{"name":"twitter:title","content":"[SUPPORT] 고객사 원격 지원: 장애 대응 회고 | devkimson | devkimson"}],["$","meta","43",{"name":"twitter:description","content":"다른 회사는 어떨 지 모르겠습니다. 백엔드 포지션에서 원격 지원과 같은 경험을 자주할까 하는 생각도 듭니다.\n진땀을 뺐지만 개인적으로 순간적인 대응력을 키워준 프로젝트가 아닐까 생각합니다. 문제를 파악하고 어떤 것이 원인인지 찾고, 어떻게 해야 해결할 수 있는지에 대한 처리 능력을 길렀다고 생각합니다.\n첫 서비스 장애 대응\n프로젝..."}],["$","meta","44",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/dalle-til-cover-edit.png"}],"$L1c","$L1d","$L1e"],"error":null,"digest":"$undefined"}
+1f:I[80622,[],"IconMark"]
+1c:["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}]
+1d:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1e:["$","$L1f","47",{}]
 f:"$a:metadata"

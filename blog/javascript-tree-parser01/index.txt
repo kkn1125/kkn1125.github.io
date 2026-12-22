@@ -7,47 +7,837 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","javascript-tree-parser01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","javascript-tree-parser01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","javascript-tree-parser01","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"javascript-tree-parser01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"javascript-tree-parser01"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","javascript-tree-parser01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","javascript-tree-parser01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","javascript-tree-parser01","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+1a:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"javascript-tree-parser01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+19:T6da,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"[JAVASCRIPT] 파일 구조 도식화 개발","description":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와 `리스트` 들여쓰기와 관련 있지 않을까 생각하면서 시작했습니다.\n목적\n이미지 사용, 기호를 하나씩 붙여가며 수작업하는 것을 덜기 위해서 만들게 되었습니다.\n개발 과정\n이번에는 테스트 자동화 및 단위 테스트를 습관화하기 위해 테스트 코드 작성에 초점을 두어 작성했는데요. 기능 개발에 있어서 이전까지는 테스트 코드의 중요성을 크게 느끼지 못했습니다.","mainEntityOfPage":"https://kkn1125.github.io/blog/javascript-tree-parser01/","image":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png","author":{"@type":"Person","name":"Kimson"},"datePublished":"2022-04-22T14:01:27.000Z","dateModified":"2023-09-05T13:16:43.000Z"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://kkn1125.github.io/"},{"@type":"ListItem","position":2,"name":"전체 글","item":"https://kkn1125.github.io/blog/"},{"@type":"ListItem","position":3,"name":"[JAVASCRIPT] 파일 구조 도식화 개발","item":"https://kkn1125.github.io/blog/javascript-tree-parser01/"}]}]}1b:T88ac,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    br: "br",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    h4: "h4",
+    hr: "hr",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "파일-구조-도식화",
+      children: "파일 구조 도식화"
+    }), "\n", _jsx(_components.p, {
+      children: "블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 ", _jsx(_components.code, {
+        children: "블록 쿼터"
+      }), "와 ", _jsx(_components.code, {
+        children: "리스트"
+      }), " 들여쓰기와 관련 있지 않을까 생각하면서 시작했습니다."]
+    }), "\n", _jsx(_components.h2, {
+      id: "목적",
+      children: "목적"
+    }), "\n", _jsx(_components.p, {
+      children: "이미지 사용, 기호를 하나씩 붙여가며 수작업하는 것을 덜기 위해서 만들게 되었습니다."
+    }), "\n", _jsx(_components.h2, {
+      id: "개발-과정",
+      children: "개발 과정"
+    }), "\n", _jsx(_components.p, {
+      children: "이번에는 테스트 자동화 및 단위 테스트를 습관화하기 위해 테스트 코드 작성에 초점을 두어 작성했는데요. 기능 개발에 있어서 이전까지는 테스트 코드의 중요성을 크게 느끼지 못했습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "개발하면서 테스트 코드를 통해서 어디에서 오류가 발생하고, 클린코드의 중요성을 한 번 더 느끼면서 최대한 군더더기 없이 코드를 짜는 데 노력했습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "코드 컨벤션을 지키면서, 파일 별로 버전과 수정시간, 작성 시간, 코드별 간단한 주석 등에 더 신경 썼습니다. 혼자 하는 작업이지만 누군가 볼 수도 있고, 나중에 작업하기 위해 볼 것이기 때문에 공들여 작성했습니다."
+    }), "\n", _jsxs(_components.p, {
+      children: ["먼저, 아래 내용의 이해를 돕기위해 ", _jsx(_components.code, {
+        children: "Tree Parser"
+      }), " 일부 내용을 설명하겠습니다."]
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "Branch = 파일 트리를 구조화하는데 필요한 기호를 말합니다. ex) \"└── root\""
+      }), "\n", _jsx(_components.li, {
+        children: "First, Second, Third = 브랜치 기호의 인덱스를 말합니다. ex) first:\"└\", second:\"─\", third:\"─\""
+      }), "\n", _jsxs(_components.li, {
+        children: ["vertical = 파일 트리 구조화에서 같은 위치(레벨)에 존재하는 파일 디렉토리를 잇는 선을 말합니다.ex)", _jsx(_components.br, {}), "\n", "　 │ 　 <----- vertical", _jsx(_components.br, {}), "\n", "　 └── brotherDirectory"]
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      id: "pipeline-개념-활용",
+      children: "Pipeline 개념 활용"
+    }), "\n", _jsx(_components.p, {
+      children: "단계별로 파싱하는 개념을 생각했습니다. 단계별로 처리하게 되면 개인적으로 생각하는 이점은 흐름을 코드 단위로 볼 때 이해가 쉽고, 어디서 어떤 오류가 났는지 명확하게 볼 수 있다는 점이라 생각합니다. 반면 단점은 의존성이 커지는 것이라 생각됩니다."
+    }), "\n", _jsx(_components.h4, {
+      id: "문자열에서-배열로",
+      children: "문자열에서 배열로"
+    }), "\n", _jsxs(_components.p, {
+      children: ["위에서 말하는 ", _jsx(_components.code, {
+        children: "pipeline"
+      }), " 개념은 아래와 같습니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 트리 파서 코드 일부"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: "/**\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " * 원문 파싱 후 브랜치를 그림\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " *\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@param"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "string", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token parameter",
+              children: "source"
+            }), "\n"]
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@returns"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "string", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "["
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "]"
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), "\n"]
+          })
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "parse"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token parameter",
+            children: "source"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  convertedLines ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "stringToArray"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "source", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  parsedLines ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "parseLines"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "convertedLines", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["위 코드는 실제 ", _jsx(_components.code, {
+        children: "Tree Parser"
+      }), "의 일부입니다. ", _jsx(_components.code, {
+        children: "stringToArray"
+      }), "와 ", _jsx(_components.code, {
+        children: "parseLines"
+      }), " 메서드는 더 많은 메서드 호출 구문을 담고 있습니다. 호출되는 메서드는 모두 단계별로 실행되어 결과물이 아래로 전달되는 방식입니다."]
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "// 트리 파서 코드 일부"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: "/**\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " * 원문 소스를 공백 제거된 줄(line) 단위 배열로 변환\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@param"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "string", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token parameter",
+              children: "source"
+            }), "\n"]
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@returns"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "string", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "["
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "]"
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), "\n"]
+          })
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "stringToArray"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token parameter",
+            children: "source"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " trimSources ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " source", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "trim"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " splitedLines ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "separateLine"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "trimSources", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " filteredLines ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "filterEmptyLine"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "splitedLines", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " filteredLines", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "stringToArray"
+      }), " 메서드의 일부입니다. 여기서 생각했던 단계별 기능은 아래와 같습니다."]
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "원문 텍스트 앞 뒤 공백 제거"
+      }), "\n", _jsx(_components.li, {
+        children: "줄 단위로 분리"
+      }), "\n", _jsx(_components.li, {
+        children: "줄 단위에서 공백이 있으면 삭제"
+      }), "\n", _jsx(_components.li, {
+        children: "필터를 거친 배열 반환"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "이름에서와 같이 딱 문자열에서 배열로 변환하는 작업만 합니다."
+    }), "\n", _jsx(_components.h4, {
+      id: "라인-파싱",
+      children: "라인 파싱"
+    }), "\n", _jsx(_components.pre, {
+      className: "language-javascript",
+      children: _jsxs(_components.code, {
+        className: "language-javascript code-highlight",
+        children: [_jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: "/**\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " * View 단에 출력하기 전 마지막 데이터 가공 상태 반환\n"
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@param"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "Object", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "["
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "]"
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), " ", _jsx(_components.span, {
+              className: "token parameter",
+              children: "lines"
+            }), "\n"]
+          })
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: _jsxs(_components.span, {
+            className: "token doc-comment comment",
+            children: [" * ", _jsx(_components.span, {
+              className: "token keyword",
+              children: "@returns"
+            }), " ", _jsxs(_components.span, {
+              className: "token class-name",
+              children: [_jsx(_components.span, {
+                className: "token punctuation",
+                children: "{"
+              }), "Object", _jsx(_components.span, {
+                className: "token punctuation",
+                children: "["
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "]"
+              }), _jsx(_components.span, {
+                className: "token punctuation",
+                children: "}"
+              })]
+            }), "\n"]
+          })
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token doc-comment comment",
+            children: " */"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method-variable function-variable method function property-access",
+            children: "parseLines"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "function"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), _jsx(_components.span, {
+            className: "token parameter",
+            children: "lines"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "{"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " convertedCountIndenceArray ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "countIndences"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "lines", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " addedThirdBranchArray ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "addThirdBranch"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "convertedCountIndenceArray", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " addedSecondBranchArray ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "addSecondBranch"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "addedThirdBranchArray", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "const"
+          }), " addedFirstBranchArray ", _jsx(_components.span, {
+            className: "token operator",
+            children: "="
+          }), " ", _jsx(_components.span, {
+            className: "token keyword",
+            children: "this"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "."
+          }), _jsx(_components.span, {
+            className: "token method function property-access",
+            children: "addFirstBranch"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "("
+          }), "addedSecondBranchArray", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ")"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token keyword control-flow",
+            children: "return"
+          }), " addedFirstBranchArray", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token punctuation",
+            children: "}"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ";"
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["라인 파싱단계인 ", _jsx(_components.code, {
+        children: "parseLines"
+      }), "는 ", _jsx(_components.code, {
+        children: "countIndences"
+      }), "메서드로 앞의 공백 개수를 먼저 분석합니다. 그 다음 ", _jsx(_components.code, {
+        children: "addThirdBranch"
+      }), "메서드로 파일 트리의 공통되는 선 기호를 그립니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "add*"
+      }), " 메서드로 각 브랜치 부분을 적절한 요소를 판별해서 기호를 선정하는 작업을 하게 됩니다. 마지막으로 ", _jsx(_components.code, {
+        children: "FirstBranch"
+      }), "까지 파싱하면 반환합니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["여기까지의 파싱 결과 타입은 ", _jsx(_components.code, {
+        children: "Object[]"
+      }), "입니다. 화면에 출력하는 메서드는 따로 있기 때문에 딱 여기까지의 일만 하고 나머지는 ", _jsx(_components.code, {
+        children: "View"
+      }), " 객체에 위임합니다."]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "브랜치가 무엇인지는 따로 설명 안 하겠습니다. 현재 포스팅의 상단 \"개발 과정\"에 설명되어 있으니 참고 바랍니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      id: "마무리",
+      children: "마무리"
+    }), "\n", _jsx(_components.p, {
+      children: "만드는 과정에서 제일 힘들었던 문제가 \"First Branch를 어떻게 정확히 결정시키는가\" 였습니다. 지금 보면 간단한 원리이지만 방법을 모르는 때에는 뭐든 어렵게 느껴지는 것 같습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "트러블슈팅에 있어서 기존에 작성했던 로직을 모두 버리고 새로운 방법으로 접근 시도를 가끔 하는데요. 여러 방식으로 접근하다 보면 적합한 솔루션을 발견할 수 있고, 해당 솔루션으로 작업하다 보면 의외로 간단하게 문제를 해결하는 제 모습을 많이 봤습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "트리 파서의 내용이 궁금하시거나 사용해보고 싶은 분은 아래 링크를 참조하시기 바랍니다 🙇‍♂️"
+    }), "\n", _jsx(_components.h2, {
+      id: "개선-사항",
+      children: "개선 사항"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["현재 개발된 결과물에서 필요한 사항을 기재한 내용입니다.", _jsx(_components.br, {}), "\n", "version v0.2.0"]
+      }), "\n"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "커스터마이징 가능한 환경"
+      }), "\n", _jsx(_components.li, {
+        children: "API 방식 지원"
+      }), "\n", _jsx(_components.li, {
+        children: "실시간 변형 메서드 추가"
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      id: "demo-site-result",
+      children: "Demo site result"
+    }), "\n", _jsxs(_components.p, {
+      children: ["├┬─This is a sample", _jsx(_components.br, {}), "\n", "│├┬─sample child 1-1", _jsx(_components.br, {}), "\n", "││└──sample child 2-1", _jsx(_components.br, {}), "\n", "│└┬─sample child 1-2", _jsx(_components.br, {}), "\n", "│ 　 └┬─sample child 2-2", _jsx(_components.br, {}), "\n", "│ 　　 └┬─children", _jsx(_components.br, {}), "\n", "│ 　　　 └──children", _jsx(_components.br, {}), "\n", "└┬─Other Parent", _jsx(_components.br, {}), "\n", "　 ├┬─child", _jsx(_components.br, {}), "\n", "　 │├┬─child", _jsx(_components.br, {}), "\n", "　 ││└──child", _jsx(_components.br, {}), "\n", "　 │├┬─test1", _jsx(_components.br, {}), "\n", "　 ││└──test2", _jsx(_components.br, {}), "\n", "　 │└──test3", _jsx(_components.br, {}), "\n", "　 └──test4"]
+    }), "\n", _jsx(_components.hr, {}), "\n", _jsx(_components.p, {
+      children: "📚 함께 보면 좋은 내용"
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://kkn1125.github.io/treeparser/",
+        children: "devkimson - tree parser::Demo Site"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://github.com/kkn1125/treeparser/",
+        children: "devkimson - tree parser::Repository"
+      })
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],["$","$L1a",null,{"source":{"compiledSource":"$1b","frontmatter":{"slug":"/javascript-tree-parser01/","title":"[JAVASCRIPT] 파일 구조 도식화 개발","date":"2022-04-22 14:01:27 +0000","modified":"2023-09-05 13:16:43 +0000","author":"Kimson","description":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와 `리스트` 들여쓰기와 관련 있지 않을까 생각하면서 시작했습니다.\n목적\n이미지 사용, 기호를 하나씩 붙여가며 수작업하는 것을 덜기 위해서 만들게 되었습니다.\n개발 과정\n이번에는 테스트 자동화 및 단위 테스트를 습관화하기 위해 테스트 코드 작성에 초점을 두어 작성했는데요. 기능 개발에 있어서 이전까지는 테스트 코드의 중요성을 크게 느끼지 못했습니다.","categories":["javascript"],"tags":["file tree","directory","til","parser"],"image":"/assets/images/post/covers/TIL-javascript.png","rating":5,"profile":false,"featured":true,"published":true,"id":"9db54259-8baa-8042-a0d0-94173ab92b2d","type":"blog"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"file tree, directory, til, parser, javascript, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"javascript"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-04-22 14:01:27 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:16:43 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"javascript"}],["$","meta","18",{"name":"article:tag","content":"file tree, directory, til, parser"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/javascript-tree-parser01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson"}],["$","meta","23",{"property":"og:description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/javascript-tree-parser01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[JAVASCRIPT] 파일 구조 도식화 개발"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-04-22 14:01:27 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:16:43 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"javascript"}],["$","meta","36",{"property":"article:tag","content":"file tree"}],["$","meta","37",{"property":"article:tag","content":"directory"}],["$","meta","38",{"property":"article:tag","content":"til"}],["$","meta","39",{"property":"article:tag","content":"parser"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],"$L2d","$L2e","$L2f"],"error":null,"digest":"$undefined"}
-30:I[80622,[],"IconMark"]
-2d:["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}]
-2e:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-2f:["$","$L30","47",{}]
+a:{"metadata":[["$","title","0",{"children":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson"}],["$","meta","1",{"name":"description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"file tree, directory, til, parser, javascript, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"javascript"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-04-22 14:01:27 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:16:43 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"javascript"}],["$","meta","18",{"name":"article:tag","content":"file tree, directory, til, parser"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/javascript-tree-parser01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson"}],["$","meta","23",{"property":"og:description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/javascript-tree-parser01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[JAVASCRIPT] 파일 구조 도식화 개발"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-04-22 14:01:27 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:16:43 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"javascript"}],["$","meta","36",{"property":"article:tag","content":"file tree"}],["$","meta","37",{"property":"article:tag","content":"directory"}],["$","meta","38",{"property":"article:tag","content":"til"}],["$","meta","39",{"property":"article:tag","content":"parser"}],["$","meta","40",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","41",{"name":"twitter:title","content":"[JAVASCRIPT] 파일 구조 도식화 개발 | devkimson"}],["$","meta","42",{"name":"twitter:description","content":"파일 구조 도식화\n블로그에 포스팅을 작성하다 보면 파일 트리를 설명할 때 이미지보다 텍스트로 표현을 해야 할 때가 있습니다.\n이미지를 사용하면 간단하게 해결되지만 번거로울 때가 있고, 이미지도 올려야 하고, 이미지가 늘어날수록 페이지가 느려지는 감이 있습니다.\n이전에 바닐라 자바스크립트로 구현했던 마크다운 파서의 `블록 쿼터`와..."}],["$","meta","43",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-javascript.png"}],["$","link","44",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],"$L1c","$L1d","$L1e"],"error":null,"digest":"$undefined"}
+1f:I[80622,[],"IconMark"]
+1c:["$","link","45",{"rel":"icon","href":"/favicon/favicon.ico"}]
+1d:["$","link","46",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1e:["$","$L1f","47",{}]
 f:"$a:metadata"

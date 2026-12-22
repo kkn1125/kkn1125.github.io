@@ -7,46 +7,698 @@ b:I[24431,[],"ViewportBoundary"]
 d:I[24431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[57150,[],""]
-:HL["/_next/static/media/a2b595637af69bc7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/1b5504ed872c8fdc.css","style"]
-:HL["/_next/static/css/381e22f8c2b5fbfb.css","style"]
-:HL["/_next/static/css/e6f35384cf2cb603.css","style"]
-0:{"P":null,"b":"IVGyy8RQ_kAAR3oZmjYig","p":"","c":["","blog","docker01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","docker01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1b5504ed872c8fdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/381e22f8c2b5fbfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","docker01","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e6f35384cf2cb603.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[41402,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],""]
-2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0, user-scalable=0"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],[["$","link","dalle-til-cover-edit.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover-edit.png","as":"image"}],["$","link","dalle-til-cover.png",{"rel":"preload","href":"/assets/images/post/covers/dalle-til-cover.png","as":"image"}],["$","link","PORTFOLIO-cover.png",{"rel":"preload","href":"/assets/images/post/covers/PORTFOLIO-cover.png","as":"image"}],["$","link","prj-1.png",{"rel":"preload","href":"/assets/images/post/covers/prj-1.png","as":"image"}],["$","link","TIL-batch.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-batch.png","as":"image"}],["$","link","TIL-bun.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-bun.png","as":"image"}],["$","link","TIL-center.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-center.png","as":"image"}],["$","link","TIL-django.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-django.png","as":"image"}],["$","link","TIL-docker.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-docker.png","as":"image"}],["$","link","TIL-express.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-express.png","as":"image"}],["$","link","TIL-fastify-adminjs-2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs-2.png","as":"image"}],["$","link","TIL-fastify-adminjs.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-fastify-adminjs.png","as":"image"}],["$","link","TIL-git.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-git.png","as":"image"}],["$","link","TIL-java.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-java.png","as":"image"}],["$","link","TIL-javascript.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-javascript.png","as":"image"}],["$","link","TIL-jenkins.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-jenkins.png","as":"image"}],["$","link","TIL-mariadb.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mariadb.png","as":"image"}],["$","link","TIL-mysql.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-mysql.png","as":"image"}],["$","link","TIL-nest.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest.png","as":"image"}],["$","link","TIL-nest2.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nest2.png","as":"image"}],["$","link","TIL-network.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-network.png","as":"image"}],["$","link","TIL-next.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-next.png","as":"image"}],["$","link","TIL-nginx.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-nginx.png","as":"image"}],["$","link","TIL-node.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-node.png","as":"image"}],["$","link","TIL-podman.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-podman.png","as":"image"}],["$","link","TIL-python.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-python.png","as":"image"}],["$","link","TIL-react.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-react.png","as":"image"}],["$","link","TIL-redis.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-redis.png","as":"image"}],["$","link","TIL-shell.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-shell.png","as":"image"}],["$","link","TIL-spring-boot.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring-boot.png","as":"image"}],["$","link","TIL-spring.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-spring.png","as":"image"}],["$","link","TIL-terminal.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-terminal.png","as":"image"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23"]}]
-24:I[91040,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-25:I[89869,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-26:I[34351,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"VisitorProvider"]
-27:I[12544,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-28:I[29415,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","2804","static/chunks/2804-979447b6937c810d.js","7855","static/chunks/7855-8fd645817762480d.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","388","static/chunks/388-62f1e2776b5570b6.js","4220","static/chunks/4220-14545ab5b37ef3aa.js","6293","static/chunks/6293-3cde2b84184b7caa.js","7177","static/chunks/app/layout-a4ef6e5340be3323.js"],"default"]
-29:I[73014,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","982","static/chunks/982-c52829f82e4265a5.js","7855","static/chunks/7855-8fd645817762480d.js","4345","static/chunks/app/not-found-92fb23631109d8f8.js"],"default"]
-2b:I[91726,["815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","982","static/chunks/982-c52829f82e4265a5.js","9588","static/chunks/9588-81a84588e0cb1628.js","777","static/chunks/777-b73b11826ce18737.js","4625","static/chunks/4625-3d29cc9b324f5b30.js","3849","static/chunks/3849-7a3d4fdfd8e2cfbc.js","847","static/chunks/847-5323582954cd18d0.js","7855","static/chunks/7855-8fd645817762480d.js","2170","static/chunks/2170-de952b7423c2ecf7.js","2241","static/chunks/2241-c0d7e80ef5fb2341.js","6293","static/chunks/6293-3cde2b84184b7caa.js","4347","static/chunks/4347-dc13a99576303638.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-585e7e5c35fffa45.js"],"default"]
-2c:I[23905,["1848","static/chunks/02b2f66c-e808af2a0ee9dd00.js","815","static/chunks/815-ccdfce8479495bea.js","6441","static/chunks/6441-f6cdc84c3a37e5e9.js","3932","static/chunks/3932-aff804e90d92eae3.js","1662","static/chunks/1662-3d2007461cb40f13.js","6293","static/chunks/6293-3cde2b84184b7caa.js","439","static/chunks/439-cddd502292f7bd03.js","5953","static/chunks/app/blog/%5Bslug%5D/page-d69657821dd98465.js"],"default",1]
-12:["$","link","TIL-three.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-three.png","as":"image"}]
-13:["$","link","TIL-thymeleaf.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-thymeleaf.png","as":"image"}]
-14:["$","link","TIL-vue.png",{"rel":"preload","href":"/assets/images/post/covers/TIL-vue.png","as":"image"}]
-15:["$","link","TIL.png",{"rel":"preload","href":"/assets/images/post/covers/TIL.png","as":"image"}]
-16:["$","link","TIM-none.png",{"rel":"preload","href":"/assets/images/post/covers/TIM-none.png","as":"image"}]
-17:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/fe2526d1-4d0b-49da-a2bc-340f08e90925","as":"image"}]
-18:["$","link","https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png",{"rel":"preload","href":"https://kkn1125.github.io/portfolio-renew/images/typoz/anyrequest.github.io_typoz_.png","as":"image"}]
-19:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/28c96bdb-5cc9-4eb9-82ec-712172fc538d","as":"image"}]
-1a:["$","link","https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e",{"rel":"preload","href":"https://github.com/kkn1125/new-solitaire/assets/71887242/d49cf751-3b1c-4607-9c2d-09670005691e","as":"image"}]
-1b:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2f1eca26-9dfb-4e49-9ef0-9241b059b085","as":"image"}]
-1c:["$","link","https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5",{"rel":"preload","href":"https://github.com/kkn1125/portfolio-renew/assets/71887242/2d8a4639-3ac0-476a-a538-cd695205e4b5","as":"image"}]
-1d:["$","link","https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e",{"rel":"preload","href":"https://github.com/kkn1125/kkn1125.github.io/assets/71887242/633a5cd9-d596-452e-9bf9-8db809723b0e","as":"image"}]
-1e:["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}]
-1f:["$","meta",null,{"name":"emotion-insertion-point","content":""}]
-20:["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}]
-21:["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}]
-22:["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]
-23:["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L24",null,{"children":[["$","$L25",null,{}],["$","$L26",null,{"children":["$","$L27",null,{"children":["$","$L28",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L29",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@2a"}]}]}]]}]]}]
-5:["$","$L2b",null,{"type":"blog","slug":"docker01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
-6:["$","$L2c",null,{"params":{"type":"blog","slug":"docker01"}}]
-2a:{}
+:HL["/_next/static/css/98c0a2dd1e014ba6.css","style"]
+0:{"P":null,"b":"4ANCd3u75u17VqtMqIaK2","p":"","c":["","blog","docker01",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","docker01","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/98c0a2dd1e014ba6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","docker01","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[41402,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],""]
+12:I[91040,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+13:I[89869,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+14:I[24688,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"VisitorProvider"]
+15:I[85369,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","5463","static/chunks/5463-3611dc61ab1199da.js","1031","static/chunks/1031-76a88082727e7e6a.js","7177","static/chunks/app/layout-902fe4abb0a82b8c.js"],"default"]
+16:I[73014,["9123","static/chunks/9123-b567656350552a81.js","9387","static/chunks/9387-c79e898740e07ef7.js","5867","static/chunks/5867-47726856999ad9ff.js","4345","static/chunks/app/not-found-b553ef885fbaa900.js"],"default"]
+2:["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","$L11",null,{"id":"kakao-sdk","src":"/assets/kakao/min/kakao.min.js","integrity":"sha384-l+xbElFSnPZ2rOaPrU//2FF5B4LB8FiX5q4fXYTlfcG4PGpMkE1vcL7kNXI6Cci0","strategy":"beforeInteractive"}],["$","$L11",null,{"id":"kakao-js","dangerouslySetInnerHTML":{"__html":"window.Kakao?.init(\"3883c8623c513cb40c2131dd889cd33f\");"},"strategy":"beforeInteractive"}],["$","meta",null,{"name":"emotion-insertion-point","content":""}],["$","$L11",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7028508433313066","async":true,"crossOrigin":"anonymous"}],["$","$L11",null,{"async":true,"rel":"preload","src":"https://www.googletagmanager.com/gtag/js?id=G-XXKQGQJWVT"}],["$","$L11",null,{"id":"gtag-layer","rel":"preload","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\n                  function gtag(){dataLayer.push(arguments);}\n                  gtag('js', new Date());\n                \n                  gtag('config', 'G-XXKQGQJWVT');"}}]]}],["$","body",null,{"children":[[["$","script","mui-color-scheme-init",{"suppressHydrationWarning":true,"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"(function() {\ntry {\n  let colorScheme = '';\n  const mode = localStorage.getItem('blog/theme') || 'system';\n  const dark = localStorage.getItem('mui-color-scheme-dark') || 'dark';\n  const light = localStorage.getItem('mui-color-scheme-light') || 'light';\n  if (mode === 'system') {\n    // handle system mode\n    const mql = window.matchMedia('(prefers-color-scheme: dark)');\n    if (mql.matches) {\n      colorScheme = dark\n    } else {\n      colorScheme = light\n    }\n  }\n  if (mode === 'light') {\n    colorScheme = light;\n  }\n  if (mode === 'dark') {\n    colorScheme = dark;\n  }\n  if (colorScheme) {\n    document.documentElement.removeAttribute('data-%s'.replace('%s', light));\n      document.documentElement.removeAttribute('data-%s'.replace('%s', dark));\n      document.documentElement.setAttribute('data-%s'.replace('%s', colorScheme), \"\");\n  }\n} catch(e){}})();"}}]],["$","$L12",null,{"children":[["$","$L13",null,{}],["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L16",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"params":"$@17"}]}]]}]]}]]}]
+18:I[52676,["2157","static/chunks/2157-a1c94efa3fb05c77.js","1356","static/chunks/1356-96d2e0b38271d35c.js","7939","static/chunks/7939-376e2d346f378478.js","9123","static/chunks/9123-b567656350552a81.js","7960","static/chunks/7960-c35a83affd0545b4.js","1031","static/chunks/1031-76a88082727e7e6a.js","4347","static/chunks/4347-54d801fde9641887.js","9730","static/chunks/app/blog/%5Bslug%5D/layout-e1d100e32084944e.js"],"default"]
+1a:I[59371,["5953","static/chunks/app/blog/%5Bslug%5D/page-134608b0f1bee160.js"],"default"]
+5:["$","$L18",null,{"type":"blog","slug":"docker01","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]
+19:T645,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"[DOCKER] docker-compose로 여러 컨테이너 관리하기","description":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1. front - api server - socket server - relay server - db server로 구성된 서버 구성을 하나의 세트로 치자면 2~3세트를 켜서 테스트를 진행해야합니다. 2. 각 서버별 환경변수를 조금씩 다르게 주어야합니다. 3. relay server가 2개 이상이라면 서로 통신하는지 테스트해야합니다.","mainEntityOfPage":"https://kkn1125.github.io/blog/docker01/","image":"https://kkn1125.github.io/assets/images/post/covers/TIL-docker.png","author":{"@type":"Person","name":"Kimson"},"datePublished":"2022-12-29T00:19:48.000Z","dateModified":"2023-09-05T13:20:58.000Z"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://kkn1125.github.io/"},{"@type":"ListItem","position":2,"name":"전체 글","item":"https://kkn1125.github.io/blog/"},{"@type":"ListItem","position":3,"name":"[DOCKER] docker-compose로 여러 컨테이너 관리하기","item":"https://kkn1125.github.io/blog/docker01/"}]}]}1b:T7085,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    blockquote: "blockquote",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    span: "span",
+    ..._provideComponents(),
+    ...props.components
+  };
+  return _jsxs(_Fragment, {
+    children: [_jsx(_components.h1, {
+      id: "docker-compose란",
+      children: "docker-compose란"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "이 블로그의 대부분의 포스팅은 작업하며 느낀 점과 트러블슈팅 혹은 사용방법 기록으로 내용이 다루어집니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁"
+    }), "\n", _jsx(_components.p, {
+      children: "최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다."
+    }), "\n", _jsx(_components.p, {
+      children: "제가 처한 상황은 이렇습니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: "front - api server - socket server - relay server - db server로 구성된 서버 구성을 하나의 세트로 치자면 2~3세트를 켜서 테스트를 진행해야합니다."
+      }), "\n", _jsx(_components.li, {
+        children: "각 서버별 환경변수를 조금씩 다르게 주어야합니다."
+      }), "\n", _jsx(_components.li, {
+        children: "relay server가 2개 이상이라면 서로 통신하는지 테스트해야합니다."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "즉, db를 제외한다 하더라도 8 ~ 12의 서버를 돌리면서 데이터 흐름을 봐야합니다. 이에 더해서 서버를 자동으로 증설하고 닫는 기능을 구현해내야합니다. 물론 pm2를 사용하면 편하겠지만 pm2를 지양하자는 내부의견으로 pm2를 쓰지않기로(?) 했습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "각설하고, 이렇게 많은 서버를 다루기위해 docker를 사용하기로 했습니다. 왜 진작에 자주 사용하지 않았나 싶었습니다. 좋다고 해서 만병통치약이 아니듯 도커를 굳이 사용하지 않아도 될 때가 있습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "docker의 빌드-컨테이너를 알게 되고 나서 많은 분이 사용하는 docker-compose가 생각나서 약간의 스터디를 했습니다. 알고 보니 여러 컨테이너를 쉽게 관리할 수 있도록 하더군요."
+    }), "\n", _jsx(_components.h2, {
+      id: "docker-compose-기초-사용방법",
+      children: "docker-compose 기초 사용방법"
+    }), "\n", _jsx(_components.p, {
+      children: "docker-compose도 익숙해지니 알 법도 합니다. 아직 사용해본 기능은 전체 기능의 5%도 안되는 것 같습니다."
+    }), "\n", _jsx(_components.p, {
+      children: "자주 이용하는 명령은 아래와 같습니다."
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: _jsx(_components.code, {
+          children: "docker-compose ps"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.code, {
+          children: "docker-compose stop/start/restart [service_name]"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.code, {
+          children: "docker-compose down"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.code, {
+          children: "docker-compose up -d"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.code, {
+          children: "docker-compose up --build"
+        })
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "특히나 1, 3, 4번을 자주 사용하는 것 같습니다. 자주라 해봤자 오늘 배워 오늘 사용한 것이기에 다른 명령을 더 알아보시고 유용한 기능 사용하시기 바랍니다."
+    }), "\n", _jsx(_components.p, {
+      children: "docker-compose를 사용하기위해 yml파일을 작성해야하는데요. 여러 블로그를 참고하면서 저에게 필요한 설정을 하게 되었습니다. 예시로 제가 적용했던 compose설정은 아래와 같습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-yml",
+      children: _jsxs(_components.code, {
+        className: "language-yml code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token key atrule",
+            children: "version"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token string",
+            children: "\"3.8\""
+          }), " ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# 3이라고하면 3버전의 최신 버전을 적용한다고 합니다."
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token key atrule",
+            children: "services"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# 이제 만들고자 하는 컨테이너를 등록하는 곳입니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# docker-compose up -d 명령을 하게 되면 container로 등록되는 녀석들입니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "api_server"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "image"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " node", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "lts\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "command"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " nodemon index.js\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "build"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "context"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " .\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "dockerfile"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ./backend/Dockerfile\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "ports"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "-"
+          }), " 3001", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), _jsx(_components.span, {
+            className: "token number",
+            children: "3001"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "working_dir"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " /home/\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "volumes"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "-"
+          }), " ./backend/", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "/home/\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "environment"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "HOST"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " 0.0.0.0\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "PORT"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <port_number", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "NODE_ENV"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " production\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "DB_HOST"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <host", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "DB_PORT"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " ", _jsx(_components.span, {
+            className: "token number",
+            children: "3306"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "DB_DATABASE"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " db_name\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "DB_USER"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <user_name", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "DB_PASS"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <password", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "SOCKET_HOS"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <socket_host", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["      ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "RELAY_HOST"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), " <relay_host", _jsx(_components.span, {
+            className: "token punctuation",
+            children: ">"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["  ", _jsx(_components.span, {
+            className: "token key atrule",
+            children: "other_server"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: ":"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: ["    ", _jsx(_components.span, {
+            className: "token comment",
+            children: "# ..."
+          }), "\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "위의 예시 아래 11개의 컨테이너가 더 있지만 속성 값만 다르고 구조가 같기에 생략합니다. 하나 씩 뜯어보겠습니다. 처음보면 이해하기 힘든 것을 아니까요."
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "image"
+      }), "는 해당 컨테이너에서 사용하고자 하는 image를 말합니다. ubuntu라면 ubuntu:22.04 또는 다른 버전을 선택하여 사용하면 됩니다. 저는 node:lts 최신버전으로 image를 사용하기로 했습니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "command"
+      }), "는 Dockerfile을 작성해보셨다면 감이 오실겁니다. ", _jsx(_components.code, {
+        children: "CMD"
+      }), "와 유사합니다. 물론 command를 비워두고 이후에 실행된 컨테이너에 exec로 접근해서 따로 조작해도 됩니다. command는 컨테이너로 등록되고 나서 바로 실행됩니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "build"
+      }), "는 어떠한 컨텍스트를 어떤 도커파일로 빌드시키느냐를 설정하는 부분입니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "ports"
+      }), "는 포트포워딩 설정을 하는 부분입니다. 저는 3001(내 로컬의 접근 시도하는 포트):3001(컨테이너에서 연결할 포트로 프로젝트의 포트가 되겠습니다)"]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "working_dir"
+      }), "는 컨테이너가 실행되는 작업 경로를 말합니다. 즉, exec로 접근하면 최초 위치가 되겠습니다. 위의 경우는 컨테이너에 접근하게되면 터미널이 /home에서 시작하게 됩니다."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "volumes"
+      }), "는 자세히 모르니 정확히 이해하는데로 수정해놓겠습니다 🥲"]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "environment"
+      }), "는 프로젝트에 사용되는 환경변수를 설정해둔 부분입니다."]
+    }), "\n", _jsx(_components.p, {
+      children: "docker-compose.yml이 위치한 곳은 아래와 같습니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-plaintext",
+      children: _jsxs(_components.code, {
+        className: "language-plaintext code-highlight",
+        children: [_jsx(_components.span, {
+          className: "code-line",
+          children: "root/\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "  ㄴ docker-compose.yml\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "  ㄴ backend\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "    ㄴ Dockerfile\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "  ㄴ ...\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "  ㄴ frontend\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "   ㄴ Dockerfile\n"
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "   ㄴ ...\n"
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "실행은 위에서 언급했던 명령을 사용합니다."
+    }), "\n", _jsx(_components.pre, {
+      className: "language-bash",
+      children: _jsxs(_components.code, {
+        className: "language-bash code-highlight",
+        children: [_jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# docker-compose에 설정한 컨테이너를 등록시킵니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " up ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-d"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 올려진 container를 확인합니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker"
+          }), " container list ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-a"
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 원하는 컨테이너에 터미널로 접근합니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker"
+          }), " ", _jsx(_components.span, {
+            className: "token builtin class-name",
+            children: "exec"
+          }), " ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-it"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "container_name", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), " /bin/bash\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# compose에 설정된 컨테이너를 정지/종료/재시작/시작 시킵니다."
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "action", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), " ", _jsx(_components.span, {
+            className: "token punctuation",
+            children: "["
+          }), _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "container_name", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), _jsx(_components.span, {
+            className: "token punctuation",
+            children: "]"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 모든 컨테이터 시작"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " start\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# backend 컨테이너만 시작"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " start backend\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 모든 컨테이너 로그를 확인 (cat명령 처럼 한 번 쭉 출력 후 다시 커멘드 라인으로 복귀)"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " logs\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# tail명령과 유사하게 로그를 실시간으로 출력"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " logs ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-f"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 특정 컨테이너만 로그 출력"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " logs ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-f"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "container_name", _jsx(_components.span, {
+            className: "token operator",
+            children: ">"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 입력된 컨테이너의 로그를 한 번에 출력"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " logs ", _jsx(_components.span, {
+            className: "token parameter variable",
+            children: "-f"
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "container_name", _jsxs(_components.span, {
+            className: "token operator",
+            children: [_jsx(_components.span, {
+              className: "token file-descriptor important",
+              children: "1"
+            }), ">"]
+          }), " ", _jsx(_components.span, {
+            className: "token operator",
+            children: "<"
+          }), "container_name", _jsxs(_components.span, {
+            className: "token operator",
+            children: [_jsx(_components.span, {
+              className: "token file-descriptor important",
+              children: "2"
+            }), ">"]
+          }), "\n"]
+        }), _jsx(_components.span, {
+          className: "code-line",
+          children: "\n"
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token comment",
+            children: "# 모든 컨테이너 삭제"
+          }), "\n"]
+        }), _jsxs(_components.span, {
+          className: "code-line",
+          children: [_jsx(_components.span, {
+            className: "token function",
+            children: "docker-compose"
+          }), " donw\n"]
+        })]
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "위의 명령만 알고 있어도 반은 한 것 같습니다. 12개 서버를 (엄밀히 말하자면 12 - 4(cli) - 1(db) = 7) 편하게 제어하고 있습니다. 개발시간이 몇배는 줄어든 것을 체감할 수 있기에 더 나아가 kubernetes와 docker swarm 등 오케스트레이션 관련 지식도 넓혀나갈 예정입니다."
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],["$","$L1a",null,{"source":{"compiledSource":"$1b","frontmatter":{"slug":"/docker01/","title":"[DOCKER] docker-compose로 여러 컨테이너 관리하기","date":"2022-12-29 00:19:48 +0000","modified":"2023-09-05 13:20:58 +0000","author":"Kimson","description":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1. front - api server - socket server - relay server - db server로 구성된 서버 구성을 하나의 세트로 치자면 2~3세트를 켜서 테스트를 진행해야합니다. 2. 각 서버별 환경변수를 조금씩 다르게 주어야합니다. 3. relay server가 2개 이상이라면 서로 통신하는지 테스트해야합니다.","categories":["docker"],"tags":["javascript","container","docker"],"image":"/assets/images/post/covers/TIL-docker.png","rating":4.5,"profile":false,"featured":true,"published":true,"id":"36a71c6d-ba2a-8dff-af52-dee5b933f923","type":"blog","nextPostId":"2c3398b8-d66d-87ab-a0ff-2a661dee0e76","nextSource":"tag","sharedTag":"container"},"scope":{}}}]]
+17:{}
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson | devkimson 블로그"}],["$","meta","1",{"name":"description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"javascript, container, docker, docker, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"docker"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-12-29 00:19:48 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:20:58 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"docker"}],["$","meta","18",{"name":"article:tag","content":"javascript, container, docker"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/docker01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson"}],["$","meta","23",{"property":"og:description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/docker01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-docker.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-12-29 00:19:48 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:20:58 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"docker"}],["$","meta","36",{"property":"article:tag","content":"javascript"}],["$","meta","37",{"property":"article:tag","content":"container"}],["$","meta","38",{"property":"article:tag","content":"docker"}],["$","meta","39",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","40",{"name":"twitter:title","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson"}],["$","meta","41",{"name":"twitter:description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","42",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-docker.png"}],["$","link","43",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","44",{"rel":"icon","href":"/favicon/favicon.ico"}],"$L2d","$L2e"],"error":null,"digest":"$undefined"}
-2f:I[80622,[],"IconMark"]
-2d:["$","link","45",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
-2e:["$","$L2f","46",{}]
+a:{"metadata":[["$","title","0",{"children":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson"}],["$","meta","1",{"name":"description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","2",{"name":"application-name","content":"devkimson"}],["$","meta","3",{"name":"author","content":"devkimson"}],["$","link","4",{"rel":"manifest","href":"/favicon/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Next.js"}],["$","meta","6",{"name":"keywords","content":"javascript, container, docker, docker, 블로그, 기술블로그, 개발, devkimson"}],["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"devkimson"}],["$","meta","9",{"name":"publisher","content":"devkimson"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","12",{"name":"category","content":"docker"}],["$","meta","13",{"name":"format-detection","content":"telephone=no"}],["$","meta","14",{"name":"article:published_time","content":"2022-12-29 00:19:48 +0000"}],["$","meta","15",{"name":"article:modified_time","content":"2023-09-05 13:20:58 +0000"}],["$","meta","16",{"name":"article:author","content":"devkimson"}],["$","meta","17",{"name":"article:section","content":"docker"}],["$","meta","18",{"name":"article:tag","content":"javascript, container, docker"}],["$","link","19",{"rel":"canonical","href":"https://kkn1125.github.io/blog/docker01/"}],["$","meta","20",{"name":"google-site-verification","content":"pPnTHKfNmML6i8GiyBMZNoyhbvX7i0SmgjNmj8r4Aos"}],["$","meta","21",{"name":"naver-site-verification","content":"6cebf2441529d02294b07c32ba2cd5ce09ba2c71"}],["$","meta","22",{"property":"og:title","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson"}],["$","meta","23",{"property":"og:description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","24",{"property":"og:url","content":"https://kkn1125.github.io/blog/docker01/"}],["$","meta","25",{"property":"og:site_name","content":"devkimson"}],["$","meta","26",{"property":"og:locale","content":"ko_KR"}],["$","meta","27",{"property":"og:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-docker.png"}],["$","meta","28",{"property":"og:image:width","content":"1200"}],["$","meta","29",{"property":"og:image:height","content":"630"}],["$","meta","30",{"property":"og:image:alt","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기"}],["$","meta","31",{"property":"og:type","content":"article"}],["$","meta","32",{"property":"article:published_time","content":"2022-12-29 00:19:48 +0000"}],["$","meta","33",{"property":"article:modified_time","content":"2023-09-05 13:20:58 +0000"}],["$","meta","34",{"property":"article:author","content":"devkimson"}],["$","meta","35",{"property":"article:section","content":"docker"}],["$","meta","36",{"property":"article:tag","content":"javascript"}],["$","meta","37",{"property":"article:tag","content":"container"}],["$","meta","38",{"property":"article:tag","content":"docker"}],["$","meta","39",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","40",{"name":"twitter:title","content":"[DOCKER] docker-compose로 여러 컨테이너 관리하기 | devkimson"}],["$","meta","41",{"name":"twitter:description","content":"도커를 어느정도 알고 이 글을 찾으셨으리라 짐작합니다 😁\n최근 프로젝트 중에 서버를 여러 개 만들어 테스트를 진행해야하는 일이 생겼는데요. 하나 씩 켜서 로그를 하나씩 검토하다보니 여간 번거로운게 아닙니다. 눈이 빠져라 쳐다보고 있자니 여러 로그를 봐야하다보니 불필요한 동작 또한 많이 생겨납니다.\n제가 처한 상황은 이렇습니다. 1..."}],["$","meta","42",{"name":"twitter:image","content":"https://kkn1125.github.io/assets/images/post/covers/TIL-docker.png"}],["$","link","43",{"rel":"shortcut icon","href":"/favicon/favicon-16x16.png"}],["$","link","44",{"rel":"icon","href":"/favicon/favicon.ico"}],"$L1c","$L1d"],"error":null,"digest":"$undefined"}
+1e:I[80622,[],"IconMark"]
+1c:["$","link","45",{"rel":"apple-touch-icon","href":"/favicon/apple-touch-icon.png"}]
+1d:["$","$L1e","46",{}]
 f:"$a:metadata"
